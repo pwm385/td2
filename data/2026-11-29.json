@@ -1,0 +1,123 @@
+{
+ "date": "2026-11-29",
+ "page_date": "2026-11-29",
+ "fetched_at": "2026-11-29T00:47:51+08:00",
+ "updated": "28 Nov · 09:02",
+ "rotation_week": {
+  "start": "2026-11-24",
+  "end": "2026-11-30"
+ },
+ "missions": [
+  {
+   "loot_en": "Refactor",
+   "loot_cn": "重构※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 17,
+   "last_seen": "2026-11-28",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gearsets/refactor.png?v=1791196680",
+   "icon": "assets/icons/gearsets/refactor.png",
+   "mission": "The Pentagon",
+   "mission_cn": "五角大楼",
+   "faction": "Black Tusk",
+   "faction_cn": "暗牙"
+  },
+  {
+   "loot_en": "Eclipse Protocol",
+   "loot_cn": "日蚀协议※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 14,
+   "last_seen": "2026-11-28",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gearsets/eclipseprotocol.png?v=1791196680",
+   "icon": "assets/icons/gearsets/eclipseprotocol.png",
+   "mission": "DARPA Research Labs",
+   "mission_cn": "DARPA 研究实验室",
+   "faction": "Black Tusk",
+   "faction_cn": "暗牙"
+  },
+  {
+   "loot_en": "Sokolov Concern",
+   "loot_cn": "索寇罗夫企业",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 19,
+   "last_seen": "2026-11-28",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/sokolovconcern.png?v=1791196678",
+   "icon": "assets/icons/brandsets/sokolovconcern.png",
+   "mission": "District Union Arena",
+   "mission_cn": "区联盟竞技场",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Hotshot",
+   "loot_cn": "神枪手※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 9,
+   "last_seen": "2026-11-28",
+   "last_seen_en": "1 day ago",
+   "priority": true,
+   "loot_src": "/assets/division2/gearsets/hotshot.png?v=1791196680",
+   "icon": "assets/icons/gearsets/hotshot.png",
+   "mission": "Roosevelt Island",
+   "mission_cn": "罗斯福岛",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  },
+  {
+   "loot_en": "Petrov Defense Group",
+   "loot_cn": "彼得罗夫防御集团",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 20,
+   "last_seen": "2026-11-28",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/petrovdefensegroup.png?v=1791196678",
+   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
+   "mission": "Space Administration HQ",
+   "mission_cn": "太空管理局总部",
+   "faction": "True Sons",
+   "faction_cn": "真实之子"
+  }
+ ],
+ "caches": [
+  {
+   "loot_en": "Masks",
+   "loot_cn": "面具",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 43,
+   "last_seen": "2026-11-28",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/mask.png",
+   "icon": "assets/icons/gear/mask.png",
+   "name": "Prototype Gear Cache",
+   "name_cn": "原型装备缓存"
+  },
+  {
+   "loot_en": "Shotguns",
+   "loot_cn": "霰弹枪",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 36,
+   "last_seen": "2026-11-28",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/shotgun.png",
+   "icon": "assets/icons/weapons/shotgun.png",
+   "name": "Prototype Weapon Cache",
+   "name_cn": "原型武器缓存"
+  }
+ ],
+ "unknown_names": []
+}
