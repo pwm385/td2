@@ -285,6 +285,10 @@
     {
      "date": "2026-11-29",
      "appearances": 36
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 37
     }
    ]
   },
@@ -337,6 +341,10 @@
     {
      "date": "2026-11-27",
      "appearances": 33
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 34
     }
    ]
   },
@@ -1141,6 +1149,38 @@
    ]
   },
   {
+   "loot_en": "Heartbreaker",
+   "loot_cn": "碎心者※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/heartbreaker.png",
+   "dates": [
+    {
+     "date": "2026-10-06",
+     "appearances": 7
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 8
+    },
+    {
+     "date": "2026-10-20",
+     "appearances": 9
+    },
+    {
+     "date": "2026-11-26",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-27",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 12
+    }
+   ]
+  },
+  {
    "loot_en": "Overlord Armaments",
    "loot_cn": "霸主军备公司",
    "category": "brand",
@@ -1265,6 +1305,34 @@
    ]
   },
   {
+   "loot_en": "Tipping Scales",
+   "loot_cn": "倾斜天平",
+   "category": "set",
+   "icon": "assets/icons/gearsets/tippingscales.png",
+   "dates": [
+    {
+     "date": "2026-10-02",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-07",
+     "appearances": 14
+    },
+    {
+     "date": "2026-10-28",
+     "appearances": 15
+    },
+    {
+     "date": "2026-10-29",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 18
+    }
+   ]
+  },
+  {
    "loot_en": "Assault Rifle",
    "loot_cn": "突击步枪",
    "category": "slot",
@@ -1288,34 +1356,6 @@
     },
     {
      "date": "2026-11-14",
-     "appearances": 11
-    }
-   ]
-  },
-  {
-   "loot_en": "Heartbreaker",
-   "loot_cn": "碎心者※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/heartbreaker.png",
-   "dates": [
-    {
-     "date": "2026-10-06",
-     "appearances": 7
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 8
-    },
-    {
-     "date": "2026-10-20",
-     "appearances": 9
-    },
-    {
-     "date": "2026-11-26",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-27",
      "appearances": 11
     }
    ]
@@ -1529,30 +1569,6 @@
     {
      "date": "2026-11-09",
      "appearances": 19
-    }
-   ]
-  },
-  {
-   "loot_en": "Tipping Scales",
-   "loot_cn": "倾斜天平",
-   "category": "set",
-   "icon": "assets/icons/gearsets/tippingscales.png",
-   "dates": [
-    {
-     "date": "2026-10-02",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-07",
-     "appearances": 14
-    },
-    {
-     "date": "2026-10-28",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-29",
-     "appearances": 16
     }
    ]
   },
@@ -1813,6 +1829,26 @@
     {
      "date": "2026-11-27",
      "appearances": 16
+    }
+   ]
+  },
+  {
+   "loot_en": "Shotgun",
+   "loot_cn": "霰弹枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/shotgun.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 18
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 20
     }
    ]
   },
@@ -2093,22 +2129,6 @@
    ]
   },
   {
-   "loot_en": "Shotgun",
-   "loot_cn": "霰弹枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/shotgun.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-03",
-     "appearances": 18
-    }
-   ]
-  },
-  {
    "loot_en": "Skill Mods",
    "loot_cn": "技能模块※",
    "category": "slot",
@@ -2189,6 +2209,22 @@
    ]
   },
   {
+   "loot_en": "China Light Industries",
+   "loot_cn": "中国光能工业公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/chinalightindustriescorporation.png",
+   "dates": [
+    {
+     "date": "2026-10-10",
+     "appearances": 6
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 9
+    }
+   ]
+  },
+  {
    "loot_en": "Eclipse Protocol",
    "loot_cn": "日蚀协议※",
    "category": "set",
@@ -2217,6 +2253,22 @@
     {
      "date": "2026-10-22",
      "appearances": 13
+    }
+   ]
+  },
+  {
+   "loot_en": "Palisade Steelworks",
+   "loot_cn": "栅栏钢铁厂※",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/palisadesteelworks.png",
+   "dates": [
+    {
+     "date": "2026-10-19",
+     "appearances": 9
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 11
     }
    ]
   },
@@ -2301,18 +2353,6 @@
    ]
   },
   {
-   "loot_en": "China Light Industries",
-   "loot_cn": "中国光能工业公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/chinalightindustriescorporation.png",
-   "dates": [
-    {
-     "date": "2026-10-10",
-     "appearances": 6
-    }
-   ]
-  },
-  {
    "loot_en": "Rifle",
    "loot_cn": "步枪",
    "category": "slot",
@@ -2344,18 +2384,6 @@
    "dates": [
     {
      "date": "2026-10-16",
-     "appearances": 9
-    }
-   ]
-  },
-  {
-   "loot_en": "Palisade Steelworks",
-   "loot_cn": "栅栏钢铁厂※",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/palisadesteelworks.png",
-   "dates": [
-    {
-     "date": "2026-10-19",
      "appearances": 9
     }
    ]
