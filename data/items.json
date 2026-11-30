@@ -85,10 +85,6 @@
     {
      "date": "2026-11-28",
      "appearances": 42
-    },
-    {
-     "date": "2026-11-29",
-     "appearances": 43
     }
    ]
   },
@@ -283,6 +279,10 @@
      "appearances": 35
     },
     {
+     "date": "2026-11-28",
+     "appearances": 35
+    },
+    {
      "date": "2026-11-29",
      "appearances": 36
     },
@@ -343,6 +343,10 @@
      "appearances": 33
     },
     {
+     "date": "2026-11-29",
+     "appearances": 33
+    },
+    {
      "date": "2026-11-30",
      "appearances": 34
     }
@@ -397,54 +401,6 @@
    ]
   },
   {
-   "loot_en": "Alps Summit Armaments",
-   "loot_cn": "阿尔卑斯山峰军事",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/alpssummitarmaments.png",
-   "dates": [
-    {
-     "date": "2026-10-28",
-     "appearances": 9
-    },
-    {
-     "date": "2026-10-29",
-     "appearances": 10
-    },
-    {
-     "date": "2026-10-31",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-08",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-09",
-     "appearances": 12
-    },
-    {
-     "date": "2026-11-13",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-22",
-     "appearances": 14
-    },
-    {
-     "date": "2026-11-23",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-24",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 16
-    }
-   ]
-  },
-  {
    "loot_en": "Kneepad",
    "loot_cn": "护膝",
    "category": "slot",
@@ -485,6 +441,50 @@
     {
      "date": "2026-11-19",
      "appearances": 13
+    }
+   ]
+  },
+  {
+   "loot_en": "Alps Summit Armaments",
+   "loot_cn": "阿尔卑斯山峰军事",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/alpssummitarmaments.png",
+   "dates": [
+    {
+     "date": "2026-10-28",
+     "appearances": 9
+    },
+    {
+     "date": "2026-10-29",
+     "appearances": 10
+    },
+    {
+     "date": "2026-10-31",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-08",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-09",
+     "appearances": 12
+    },
+    {
+     "date": "2026-11-13",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-22",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-23",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-24",
+     "appearances": 15
     }
    ]
   },
@@ -873,38 +873,38 @@
    ]
   },
   {
-   "loot_en": "Gila Guard",
-   "loot_cn": "毒蜥守卫队",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/gilaguard.png",
+   "loot_en": "Heartbreaker",
+   "loot_cn": "碎心者※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/heartbreaker.png",
    "dates": [
     {
-     "date": "2026-10-04",
-     "appearances": 11
+     "date": "2026-10-06",
+     "appearances": 7
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 8
     },
     {
      "date": "2026-10-20",
+     "appearances": 9
+    },
+    {
+     "date": "2026-11-26",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-27",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-30",
      "appearances": 12
-    },
-    {
-     "date": "2026-10-26",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-27",
-     "appearances": 14
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 18
     }
    ]
   },
@@ -975,8 +975,8 @@
      "appearances": 18
     },
     {
-     "date": "2026-11-29",
-     "appearances": 20
+     "date": "2026-11-28",
+     "appearances": 19
     }
    ]
   },
@@ -1085,6 +1085,38 @@
    ]
   },
   {
+   "loot_en": "Tipping Scales",
+   "loot_cn": "倾斜天平",
+   "category": "set",
+   "icon": "assets/icons/gearsets/tippingscales.png",
+   "dates": [
+    {
+     "date": "2026-10-02",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-07",
+     "appearances": 14
+    },
+    {
+     "date": "2026-10-28",
+     "appearances": 15
+    },
+    {
+     "date": "2026-10-29",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 17
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 18
+    }
+   ]
+  },
+  {
    "loot_en": "SMGs",
    "loot_cn": "冲锋枪",
    "category": "slot",
@@ -1149,34 +1181,34 @@
    ]
   },
   {
-   "loot_en": "Heartbreaker",
-   "loot_cn": "碎心者※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/heartbreaker.png",
+   "loot_en": "Gila Guard",
+   "loot_cn": "毒蜥守卫队",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/gilaguard.png",
    "dates": [
     {
-     "date": "2026-10-06",
-     "appearances": 7
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 8
+     "date": "2026-10-04",
+     "appearances": 11
     },
     {
      "date": "2026-10-20",
-     "appearances": 9
-    },
-    {
-     "date": "2026-11-26",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-27",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-30",
      "appearances": 12
+    },
+    {
+     "date": "2026-10-26",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-27",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 16
     }
    ]
   },
@@ -1239,8 +1271,8 @@
      "appearances": 15
     },
     {
-     "date": "2026-11-29",
-     "appearances": 17
+     "date": "2026-11-28",
+     "appearances": 16
     }
    ]
   },
@@ -1301,34 +1333,6 @@
     {
      "date": "2026-10-27",
      "appearances": 16
-    }
-   ]
-  },
-  {
-   "loot_en": "Tipping Scales",
-   "loot_cn": "倾斜天平",
-   "category": "set",
-   "icon": "assets/icons/gearsets/tippingscales.png",
-   "dates": [
-    {
-     "date": "2026-10-02",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-07",
-     "appearances": 14
-    },
-    {
-     "date": "2026-10-28",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-29",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 18
     }
    ]
   },
@@ -1445,34 +1449,6 @@
    ]
   },
   {
-   "loot_en": "Pistols",
-   "loot_cn": "手枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/pistol.png",
-   "dates": [
-    {
-     "date": "2026-10-30",
-     "appearances": 22
-    },
-    {
-     "date": "2026-11-10",
-     "appearances": 23
-    },
-    {
-     "date": "2026-11-11",
-     "appearances": 23
-    },
-    {
-     "date": "2026-11-14",
-     "appearances": 24
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 25
-    }
-   ]
-  },
-  {
    "loot_en": "Uzina Getica",
    "loot_cn": "乌兹娜·格蒂卡※",
    "category": "brand",
@@ -1569,6 +1545,30 @@
     {
      "date": "2026-11-09",
      "appearances": 19
+    }
+   ]
+  },
+  {
+   "loot_en": "Shotgun",
+   "loot_cn": "霰弹枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/shotgun.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 18
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 19
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 20
     }
    ]
   },
@@ -1807,8 +1807,32 @@
      "appearances": 18
     },
     {
-     "date": "2026-11-29",
-     "appearances": 19
+     "date": "2026-11-28",
+     "appearances": 18
+    }
+   ]
+  },
+  {
+   "loot_en": "Pistols",
+   "loot_cn": "手枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/pistol.png",
+   "dates": [
+    {
+     "date": "2026-10-30",
+     "appearances": 22
+    },
+    {
+     "date": "2026-11-10",
+     "appearances": 23
+    },
+    {
+     "date": "2026-11-11",
+     "appearances": 23
+    },
+    {
+     "date": "2026-11-14",
+     "appearances": 24
     }
    ]
   },
@@ -1829,26 +1853,6 @@
     {
      "date": "2026-11-27",
      "appearances": 16
-    }
-   ]
-  },
-  {
-   "loot_en": "Shotgun",
-   "loot_cn": "霰弹枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/shotgun.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-03",
-     "appearances": 18
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 20
     }
    ]
   },
@@ -1973,6 +1977,26 @@
    ]
   },
   {
+   "loot_en": "China Light Industries",
+   "loot_cn": "中国光能工业公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/chinalightindustriescorporation.png",
+   "dates": [
+    {
+     "date": "2026-10-10",
+     "appearances": 6
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 8
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 9
+    }
+   ]
+  },
+  {
    "loot_en": "Edelweiss GPz",
    "loot_cn": "雪绒花 GPz※",
    "category": "brand",
@@ -2053,6 +2077,26 @@
    ]
   },
   {
+   "loot_en": "Palisade Steelworks",
+   "loot_cn": "栅栏钢铁厂※",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/palisadesteelworks.png",
+   "dates": [
+    {
+     "date": "2026-10-19",
+     "appearances": 9
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 10
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 11
+    }
+   ]
+  },
+  {
    "loot_en": "Aces & Eights",
    "loot_cn": "王牌与八点※",
    "category": "set",
@@ -2109,22 +2153,6 @@
     {
      "date": "2026-11-13",
      "appearances": 15
-    }
-   ]
-  },
-  {
-   "loot_en": "Brazos de Arcabuz",
-   "loot_cn": "阿卡布兹之臂※",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/brazosdearcabuz.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 8
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 10
     }
    ]
   },
@@ -2187,8 +2215,8 @@
      "appearances": 7
     },
     {
-     "date": "2026-11-29",
-     "appearances": 9
+     "date": "2026-11-28",
+     "appearances": 8
     }
    ]
   },
@@ -2209,22 +2237,6 @@
    ]
   },
   {
-   "loot_en": "China Light Industries",
-   "loot_cn": "中国光能工业公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/chinalightindustriescorporation.png",
-   "dates": [
-    {
-     "date": "2026-10-10",
-     "appearances": 6
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 9
-    }
-   ]
-  },
-  {
    "loot_en": "Eclipse Protocol",
    "loot_cn": "日蚀协议※",
    "category": "set",
@@ -2235,8 +2247,8 @@
      "appearances": 11
     },
     {
-     "date": "2026-11-29",
-     "appearances": 14
+     "date": "2026-11-28",
+     "appearances": 13
     }
    ]
   },
@@ -2253,22 +2265,6 @@
     {
      "date": "2026-10-22",
      "appearances": 13
-    }
-   ]
-  },
-  {
-   "loot_en": "Palisade Steelworks",
-   "loot_cn": "栅栏钢铁厂※",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/palisadesteelworks.png",
-   "dates": [
-    {
-     "date": "2026-10-19",
-     "appearances": 9
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 11
     }
    ]
   },
@@ -2305,22 +2301,6 @@
    ]
   },
   {
-   "loot_en": "Murakami Industries",
-   "loot_cn": "村上工业",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/murakamiindustries.png",
-   "dates": [
-    {
-     "date": "2026-10-30",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 17
-    }
-   ]
-  },
-  {
    "loot_en": "Golan Gear Ltd",
    "loot_cn": "戈兰装备有限公司",
    "category": "brand",
@@ -2349,6 +2329,18 @@
     {
      "date": "2026-11-11",
      "appearances": 3
+    }
+   ]
+  },
+  {
+   "loot_en": "Brazos de Arcabuz",
+   "loot_cn": "阿卡布兹之臂※",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/brazosdearcabuz.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 8
     }
    ]
   },
@@ -2413,6 +2405,18 @@
    ]
   },
   {
+   "loot_en": "Murakami Industries",
+   "loot_cn": "村上工业",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/murakamiindustries.png",
+   "dates": [
+    {
+     "date": "2026-10-30",
+     "appearances": 16
+    }
+   ]
+  },
+  {
    "loot_en": "Marksman Rifle",
    "loot_cn": null,
    "category": "unknown",
@@ -2433,18 +2437,6 @@
     {
      "date": "2026-11-25",
      "appearances": 13
-    }
-   ]
-  },
-  {
-   "loot_en": "Field General",
-   "loot_cn": null,
-   "category": "unknown",
-   "icon": "assets/icons/gearsets/fieldgeneral.png",
-   "dates": [
-    {
-     "date": "2026-11-28",
-     "appearances": 2
     }
    ]
   }
