@@ -157,6 +157,10 @@
     {
      "date": "2026-12-02",
      "appearances": 31
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 31
     }
    ]
   },
@@ -413,6 +417,50 @@
    ]
   },
   {
+   "loot_en": "Electrique",
+   "loot_cn": "电气※",
+   "category": "set",
+   "icon": "assets/icons/brandsets/electrique.png",
+   "dates": [
+    {
+     "date": "2026-09-30",
+     "appearances": 15
+    },
+    {
+     "date": "2026-10-08",
+     "appearances": 16
+    },
+    {
+     "date": "2026-10-24",
+     "appearances": 17
+    },
+    {
+     "date": "2026-11-12",
+     "appearances": 19
+    },
+    {
+     "date": "2026-11-22",
+     "appearances": 19
+    },
+    {
+     "date": "2026-11-23",
+     "appearances": 20
+    },
+    {
+     "date": "2026-11-24",
+     "appearances": 20
+    },
+    {
+     "date": "2026-12-02",
+     "appearances": 21
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 21
+    }
+   ]
+  },
+  {
    "loot_en": "Kneepad",
    "loot_cn": "护膝",
    "category": "slot",
@@ -501,46 +549,6 @@
    ]
   },
   {
-   "loot_en": "Electrique",
-   "loot_cn": "电气※",
-   "category": "set",
-   "icon": "assets/icons/brandsets/electrique.png",
-   "dates": [
-    {
-     "date": "2026-09-30",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-08",
-     "appearances": 16
-    },
-    {
-     "date": "2026-10-24",
-     "appearances": 17
-    },
-    {
-     "date": "2026-11-12",
-     "appearances": 19
-    },
-    {
-     "date": "2026-11-22",
-     "appearances": 19
-    },
-    {
-     "date": "2026-11-23",
-     "appearances": 20
-    },
-    {
-     "date": "2026-11-24",
-     "appearances": 20
-    },
-    {
-     "date": "2026-12-02",
-     "appearances": 21
-    }
-   ]
-  },
-  {
    "loot_en": "Holster",
    "loot_cn": "枪套",
    "category": "slot",
@@ -617,6 +625,46 @@
     {
      "date": "2026-10-27",
      "appearances": 30
+    }
+   ]
+  },
+  {
+   "loot_en": "Umbra Initiative",
+   "loot_cn": "暗影行动※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/umbrainitiative.png",
+   "dates": [
+    {
+     "date": "2026-10-03",
+     "appearances": 10
+    },
+    {
+     "date": "2026-11-05",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-06",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-22",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-23",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-24",
+     "appearances": 14
+    },
+    {
+     "date": "2026-12-02",
+     "appearances": 15
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 15
     }
    ]
   },
@@ -853,42 +901,6 @@
     {
      "date": "2026-12-01",
      "appearances": 18
-    }
-   ]
-  },
-  {
-   "loot_en": "Umbra Initiative",
-   "loot_cn": "暗影行动※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/umbrainitiative.png",
-   "dates": [
-    {
-     "date": "2026-10-03",
-     "appearances": 10
-    },
-    {
-     "date": "2026-11-05",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-06",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-22",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-23",
-     "appearances": 14
-    },
-    {
-     "date": "2026-11-24",
-     "appearances": 14
-    },
-    {
-     "date": "2026-12-02",
-     "appearances": 15
     }
    ]
   },
@@ -1393,6 +1405,62 @@
    ]
   },
   {
+   "loot_en": "Kneepads",
+   "loot_cn": "护膝",
+   "category": "slot",
+   "icon": "assets/icons/gear/kneepads.png",
+   "dates": [
+    {
+     "date": "2026-10-02",
+     "appearances": 30
+    },
+    {
+     "date": "2026-10-30",
+     "appearances": 32
+    },
+    {
+     "date": "2026-11-04",
+     "appearances": 33
+    },
+    {
+     "date": "2026-12-02",
+     "appearances": 35
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 35
+    }
+   ]
+  },
+  {
+   "loot_en": "Urban Lookout",
+   "loot_cn": "城市瞭望※",
+   "category": "set",
+   "icon": "assets/icons/brandsets/urbanlookout.png",
+   "dates": [
+    {
+     "date": "2026-10-03",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-01",
+     "appearances": 12
+    },
+    {
+     "date": "2026-11-02",
+     "appearances": 13
+    },
+    {
+     "date": "2026-12-02",
+     "appearances": 14
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 14
+    }
+   ]
+  },
+  {
    "loot_en": "Assault Rifle",
    "loot_cn": "突击步枪",
    "category": "slot",
@@ -1445,6 +1513,34 @@
     {
      "date": "2026-11-03",
      "appearances": 19
+    }
+   ]
+  },
+  {
+   "loot_en": "Ongoing Directive",
+   "loot_cn": "持续指令※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/ongoingdirective.png",
+   "dates": [
+    {
+     "date": "2026-10-08",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-30",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-25",
+     "appearances": 16
+    },
+    {
+     "date": "2026-12-02",
+     "appearances": 18
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 18
     }
    ]
   },
@@ -1605,54 +1701,6 @@
    ]
   },
   {
-   "loot_en": "Kneepads",
-   "loot_cn": "护膝",
-   "category": "slot",
-   "icon": "assets/icons/gear/kneepads.png",
-   "dates": [
-    {
-     "date": "2026-10-02",
-     "appearances": 30
-    },
-    {
-     "date": "2026-10-30",
-     "appearances": 32
-    },
-    {
-     "date": "2026-11-04",
-     "appearances": 33
-    },
-    {
-     "date": "2026-12-02",
-     "appearances": 35
-    }
-   ]
-  },
-  {
-   "loot_en": "Urban Lookout",
-   "loot_cn": "城市瞭望※",
-   "category": "set",
-   "icon": "assets/icons/brandsets/urbanlookout.png",
-   "dates": [
-    {
-     "date": "2026-10-03",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-01",
-     "appearances": 12
-    },
-    {
-     "date": "2026-11-02",
-     "appearances": 13
-    },
-    {
-     "date": "2026-12-02",
-     "appearances": 14
-    }
-   ]
-  },
-  {
    "loot_en": "Mask",
    "loot_cn": "面具",
    "category": "slot",
@@ -1745,30 +1793,6 @@
     {
      "date": "2026-11-13",
      "appearances": 10
-    }
-   ]
-  },
-  {
-   "loot_en": "Ongoing Directive",
-   "loot_cn": "持续指令※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/ongoingdirective.png",
-   "dates": [
-    {
-     "date": "2026-10-08",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-30",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-25",
-     "appearances": 16
-    },
-    {
-     "date": "2026-12-02",
-     "appearances": 18
     }
    ]
   },
@@ -2385,6 +2409,22 @@
    ]
   },
   {
+   "loot_en": "Field General",
+   "loot_cn": null,
+   "category": "unknown",
+   "icon": "assets/icons/gearsets/fieldgeneral.png",
+   "dates": [
+    {
+     "date": "2026-12-02",
+     "appearances": 3
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 3
+    }
+   ]
+  },
+  {
    "loot_en": "Brazos de Arcabuz",
    "loot_cn": "阿卡布兹之臂※",
    "category": "brand",
@@ -2489,18 +2529,6 @@
     {
      "date": "2026-11-25",
      "appearances": 13
-    }
-   ]
-  },
-  {
-   "loot_en": "Field General",
-   "loot_cn": null,
-   "category": "unknown",
-   "icon": "assets/icons/gearsets/fieldgeneral.png",
-   "dates": [
-    {
-     "date": "2026-12-02",
-     "appearances": 3
     }
    ]
   }
