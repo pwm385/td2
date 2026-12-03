@@ -365,6 +365,10 @@
     {
      "date": "2026-12-01",
      "appearances": 34
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 35
     }
    ]
   },
@@ -457,6 +461,94 @@
     {
      "date": "2026-12-03",
      "appearances": 21
+    }
+   ]
+  },
+  {
+   "loot_en": "Rifles",
+   "loot_cn": "步枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/rifle.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 23
+    },
+    {
+     "date": "2026-10-05",
+     "appearances": 24
+    },
+    {
+     "date": "2026-10-06",
+     "appearances": 25
+    },
+    {
+     "date": "2026-10-08",
+     "appearances": 26
+    },
+    {
+     "date": "2026-10-13",
+     "appearances": 27
+    },
+    {
+     "date": "2026-10-17",
+     "appearances": 28
+    },
+    {
+     "date": "2026-10-21",
+     "appearances": 29
+    },
+    {
+     "date": "2026-10-27",
+     "appearances": 30
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 36
+    }
+   ]
+  },
+  {
+   "loot_en": "Grupo Sombra S.A.",
+   "loot_cn": "影子军团股份有限公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/gruposombrasa.png",
+   "dates": [
+    {
+     "date": "2026-10-09",
+     "appearances": 11
+    },
+    {
+     "date": "2026-10-15",
+     "appearances": 12
+    },
+    {
+     "date": "2026-10-27",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-22",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-23",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-24",
+     "appearances": 16
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 19
     }
    ]
   },
@@ -589,42 +681,42 @@
    ]
   },
   {
-   "loot_en": "Rifles",
-   "loot_cn": "步枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/rifle.png",
+   "loot_en": "Tipping Scales",
+   "loot_cn": "倾斜天平",
+   "category": "set",
+   "icon": "assets/icons/gearsets/tippingscales.png",
    "dates": [
     {
-     "date": "2026-10-01",
-     "appearances": 23
+     "date": "2026-10-02",
+     "appearances": 13
     },
     {
-     "date": "2026-10-05",
-     "appearances": 24
+     "date": "2026-10-07",
+     "appearances": 14
     },
     {
-     "date": "2026-10-06",
-     "appearances": 25
+     "date": "2026-10-28",
+     "appearances": 15
     },
     {
-     "date": "2026-10-08",
-     "appearances": 26
+     "date": "2026-10-29",
+     "appearances": 16
     },
     {
-     "date": "2026-10-13",
-     "appearances": 27
+     "date": "2026-11-29",
+     "appearances": 17
     },
     {
-     "date": "2026-10-17",
-     "appearances": 28
+     "date": "2026-11-30",
+     "appearances": 18
     },
     {
-     "date": "2026-10-21",
-     "appearances": 29
+     "date": "2026-12-01",
+     "appearances": 18
     },
     {
-     "date": "2026-10-27",
-     "appearances": 30
+     "date": "2026-12-04",
+     "appearances": 19
     }
    ]
   },
@@ -789,46 +881,6 @@
    ]
   },
   {
-   "loot_en": "Grupo Sombra S.A.",
-   "loot_cn": "影子军团股份有限公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/gruposombrasa.png",
-   "dates": [
-    {
-     "date": "2026-10-09",
-     "appearances": 11
-    },
-    {
-     "date": "2026-10-15",
-     "appearances": 12
-    },
-    {
-     "date": "2026-10-27",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-22",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-23",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-24",
-     "appearances": 16
-    }
-   ]
-  },
-  {
    "loot_en": "LMGs",
    "loot_cn": "轻机枪",
    "category": "slot",
@@ -865,42 +917,6 @@
     {
      "date": "2026-11-25",
      "appearances": 29
-    }
-   ]
-  },
-  {
-   "loot_en": "Tipping Scales",
-   "loot_cn": "倾斜天平",
-   "category": "set",
-   "icon": "assets/icons/gearsets/tippingscales.png",
-   "dates": [
-    {
-     "date": "2026-10-02",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-07",
-     "appearances": 14
-    },
-    {
-     "date": "2026-10-28",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-29",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-29",
-     "appearances": 17
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 18
-    },
-    {
-     "date": "2026-12-01",
-     "appearances": 18
     }
    ]
   },
@@ -1189,6 +1205,38 @@
    ]
   },
   {
+   "loot_en": "Shotgun",
+   "loot_cn": "霰弹枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/shotgun.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 18
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 19
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 20
+    },
+    {
+     "date": "2026-12-01",
+     "appearances": 20
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 22
+    }
+   ]
+  },
+  {
    "loot_en": "SMGs",
    "loot_cn": "冲锋枪",
    "category": "slot",
@@ -1285,6 +1333,38 @@
    ]
   },
   {
+   "loot_en": "Ongoing Directive",
+   "loot_cn": "持续指令※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/ongoingdirective.png",
+   "dates": [
+    {
+     "date": "2026-10-08",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-30",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-25",
+     "appearances": 16
+    },
+    {
+     "date": "2026-12-02",
+     "appearances": 18
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 18
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 19
+    }
+   ]
+  },
+  {
    "loot_en": "Refactor",
    "loot_cn": "重构※",
    "category": "set",
@@ -1373,34 +1453,6 @@
     {
      "date": "2026-10-27",
      "appearances": 16
-    }
-   ]
-  },
-  {
-   "loot_en": "Shotgun",
-   "loot_cn": "霰弹枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/shotgun.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-03",
-     "appearances": 18
-    },
-    {
-     "date": "2026-11-29",
-     "appearances": 19
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 20
-    },
-    {
-     "date": "2026-12-01",
-     "appearances": 20
     }
    ]
   },
@@ -1513,34 +1565,6 @@
     {
      "date": "2026-11-03",
      "appearances": 19
-    }
-   ]
-  },
-  {
-   "loot_en": "Ongoing Directive",
-   "loot_cn": "持续指令※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/ongoingdirective.png",
-   "dates": [
-    {
-     "date": "2026-10-08",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-30",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-25",
-     "appearances": 16
-    },
-    {
-     "date": "2026-12-02",
-     "appearances": 18
-    },
-    {
-     "date": "2026-12-03",
-     "appearances": 18
     }
    ]
   },
@@ -2013,6 +2037,30 @@
    ]
   },
   {
+   "loot_en": "Lengmo",
+   "loot_cn": "冷魔※",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/lengmo.png",
+   "dates": [
+    {
+     "date": "2026-11-01",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-02",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-13",
+     "appearances": 15
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 16
+    }
+   ]
+  },
+  {
    "loot_en": "Measured Assembly",
    "loot_cn": "度量装配※",
    "category": "set",
@@ -2209,26 +2257,6 @@
     {
      "date": "2026-11-18",
      "appearances": 16
-    }
-   ]
-  },
-  {
-   "loot_en": "Lengmo",
-   "loot_cn": "冷魔※",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/lengmo.png",
-   "dates": [
-    {
-     "date": "2026-11-01",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-02",
-     "appearances": 14
-    },
-    {
-     "date": "2026-11-13",
-     "appearances": 15
     }
    ]
   },
