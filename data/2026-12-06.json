@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-06",
+ "page_date": "2026-12-06",
+ "fetched_at": "2026-12-06T01:05:13+08:00",
+ "updated": "05 Dec · 09:00",
+ "rotation_week": {
+  "start": "2026-12-01",
+  "end": "2026-12-07"
+ },
+ "missions": [
+  {
+   "loot_en": "Kneepad",
+   "loot_cn": "护膝",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 14,
+   "last_seen": "2026-12-05",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/kneepads.png?v=1791196680",
+   "icon": "assets/icons/gear/kneepads.png",
+   "mission": "Wall Street",
+   "mission_cn": "华尔街",
+   "faction": "Rikers",
+   "faction_cn": "赖克斯帮"
+  },
+  {
+   "loot_en": "Virtuoso",
+   "loot_cn": "名家※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 17,
+   "last_seen": "2026-12-05",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gearsets/virtuoso.png?v=1791196680",
+   "icon": "assets/icons/gearsets/virtuoso.png",
+   "mission": "Roosevelt Island",
+   "mission_cn": "罗斯福岛",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  },
+  {
+   "loot_en": "Petrov Defense Group",
+   "loot_cn": "彼得罗夫防御集团",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 22,
+   "last_seen": "2026-12-05",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/petrovdefensegroup.png?v=1791196678",
+   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
+   "mission": "DCD Headquarters",
+   "mission_cn": "DCD 总部",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  },
+  {
+   "loot_en": "Holster",
+   "loot_cn": "枪套",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 19,
+   "last_seen": "2026-12-05",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/holster.png?v=1791196680",
+   "icon": "assets/icons/gear/holster.png",
+   "mission": "Air & Space Museum",
+   "mission_cn": "航空航天博物馆",
+   "faction": "True Sons",
+   "faction_cn": "真实之子"
+  },
+  {
+   "loot_en": "Zwiadowka Sp. z o.o",
+   "loot_cn": "侦察兵",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 17,
+   "last_seen": "2026-12-05",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/zwiadowkaspzoo.png?v=1791196678",
+   "icon": "assets/icons/brandsets/zwiadowkaspzoo.png",
+   "mission": "District Union Arena",
+   "mission_cn": "区联盟竞技场",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  }
+ ],
+ "caches": [
+  {
+   "loot_en": "Holsters",
+   "loot_cn": "枪套",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 32,
+   "last_seen": "2026-12-05",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/holster.png",
+   "icon": "assets/icons/gear/holster.png",
+   "name": "Prototype Gear Cache",
+   "name_cn": "原型装备缓存"
+  },
+  {
+   "loot_en": "Assault Rifles",
+   "loot_cn": "突击步枪",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 33,
+   "last_seen": "2026-12-05",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/ar.png",
+   "icon": "assets/icons/weapons/ar.png",
+   "name": "Prototype Weapon Cache",
+   "name_cn": "原型武器缓存"
+  }
+ ],
+ "unknown_names": []
+}
