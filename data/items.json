@@ -169,78 +169,6 @@
    ]
   },
   {
-   "loot_en": "Chest Pieces",
-   "loot_cn": "护甲",
-   "category": "slot",
-   "icon": "assets/icons/gear/chest.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 21
-    },
-    {
-     "date": "2026-10-03",
-     "appearances": 22
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 23
-    },
-    {
-     "date": "2026-10-11",
-     "appearances": 24
-    },
-    {
-     "date": "2026-10-12",
-     "appearances": 25
-    },
-    {
-     "date": "2026-10-14",
-     "appearances": 26
-    },
-    {
-     "date": "2026-10-16",
-     "appearances": 27
-    },
-    {
-     "date": "2026-10-19",
-     "appearances": 28
-    },
-    {
-     "date": "2026-11-03",
-     "appearances": 30
-    },
-    {
-     "date": "2026-11-26",
-     "appearances": 33
-    },
-    {
-     "date": "2026-11-27",
-     "appearances": 33
-    },
-    {
-     "date": "2026-11-29",
-     "appearances": 33
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 34
-    },
-    {
-     "date": "2026-12-01",
-     "appearances": 34
-    },
-    {
-     "date": "2026-12-04",
-     "appearances": 35
-    },
-    {
-     "date": "2026-12-05",
-     "appearances": 35
-    }
-   ]
-  },
-  {
    "loot_en": "Gloves",
    "loot_cn": "手套",
    "category": "slot",
@@ -309,6 +237,86 @@
     {
      "date": "2026-11-19",
      "appearances": 17
+    },
+    {
+     "date": "2026-12-07",
+     "appearances": 18
+    },
+    {
+     "date": "2026-12-07",
+     "appearances": 37
+    }
+   ]
+  },
+  {
+   "loot_en": "Chest Pieces",
+   "loot_cn": "护甲",
+   "category": "slot",
+   "icon": "assets/icons/gear/chest.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 21
+    },
+    {
+     "date": "2026-10-03",
+     "appearances": 22
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 23
+    },
+    {
+     "date": "2026-10-11",
+     "appearances": 24
+    },
+    {
+     "date": "2026-10-12",
+     "appearances": 25
+    },
+    {
+     "date": "2026-10-14",
+     "appearances": 26
+    },
+    {
+     "date": "2026-10-16",
+     "appearances": 27
+    },
+    {
+     "date": "2026-10-19",
+     "appearances": 28
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 30
+    },
+    {
+     "date": "2026-11-26",
+     "appearances": 33
+    },
+    {
+     "date": "2026-11-27",
+     "appearances": 33
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 33
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 34
+    },
+    {
+     "date": "2026-12-01",
+     "appearances": 34
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 35
+    },
+    {
+     "date": "2026-12-05",
+     "appearances": 35
     }
    ]
   },
@@ -425,6 +433,10 @@
     {
      "date": "2026-12-05",
      "appearances": 36
+    },
+    {
+     "date": "2026-12-07",
+     "appearances": 37
     }
    ]
   },
@@ -1033,6 +1045,42 @@
    ]
   },
   {
+   "loot_en": "Gear Mods",
+   "loot_cn": "装备模块※",
+   "category": "slot",
+   "icon": "assets/icons/gear/gearmod.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 17
+    },
+    {
+     "date": "2026-10-04",
+     "appearances": 18
+    },
+    {
+     "date": "2026-10-05",
+     "appearances": 19
+    },
+    {
+     "date": "2026-10-14",
+     "appearances": 20
+    },
+    {
+     "date": "2026-11-10",
+     "appearances": 22
+    },
+    {
+     "date": "2026-11-11",
+     "appearances": 22
+    },
+    {
+     "date": "2026-12-07",
+     "appearances": 24
+    }
+   ]
+  },
+  {
    "loot_en": "Shotgun",
    "loot_cn": "霰弹枪",
    "category": "slot",
@@ -1281,38 +1329,6 @@
     {
      "date": "2026-11-24",
      "appearances": 18
-    }
-   ]
-  },
-  {
-   "loot_en": "Gear Mods",
-   "loot_cn": "装备模块※",
-   "category": "slot",
-   "icon": "assets/icons/gear/gearmod.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 17
-    },
-    {
-     "date": "2026-10-04",
-     "appearances": 18
-    },
-    {
-     "date": "2026-10-05",
-     "appearances": 19
-    },
-    {
-     "date": "2026-10-14",
-     "appearances": 20
-    },
-    {
-     "date": "2026-11-10",
-     "appearances": 22
-    },
-    {
-     "date": "2026-11-11",
-     "appearances": 22
     }
    ]
   },
@@ -1617,6 +1633,34 @@
    ]
   },
   {
+   "loot_en": "China Light Industries",
+   "loot_cn": "中国光能工业公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/chinalightindustriescorporation.png",
+   "dates": [
+    {
+     "date": "2026-10-10",
+     "appearances": 6
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 8
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 9
+    },
+    {
+     "date": "2026-12-01",
+     "appearances": 9
+    },
+    {
+     "date": "2026-12-07",
+     "appearances": 10
+    }
+   ]
+  },
+  {
    "loot_en": "Hard Wired",
    "loot_cn": "硬连线※",
    "category": "set",
@@ -1669,6 +1713,34 @@
     {
      "date": "2026-10-31",
      "appearances": 18
+    }
+   ]
+  },
+  {
+   "loot_en": "Palisade Steelworks",
+   "loot_cn": "栅栏钢铁厂※",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/palisadesteelworks.png",
+   "dates": [
+    {
+     "date": "2026-10-19",
+     "appearances": 9
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 10
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 11
+    },
+    {
+     "date": "2026-12-01",
+     "appearances": 11
+    },
+    {
+     "date": "2026-12-07",
+     "appearances": 13
     }
    ]
   },
@@ -1921,30 +1993,6 @@
    ]
   },
   {
-   "loot_en": "China Light Industries",
-   "loot_cn": "中国光能工业公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/chinalightindustriescorporation.png",
-   "dates": [
-    {
-     "date": "2026-10-10",
-     "appearances": 6
-    },
-    {
-     "date": "2026-11-29",
-     "appearances": 8
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 9
-    },
-    {
-     "date": "2026-12-01",
-     "appearances": 9
-    }
-   ]
-  },
-  {
    "loot_en": "Pistol",
    "loot_cn": "手枪",
    "category": "slot",
@@ -2065,30 +2113,6 @@
    ]
   },
   {
-   "loot_en": "Palisade Steelworks",
-   "loot_cn": "栅栏钢铁厂※",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/palisadesteelworks.png",
-   "dates": [
-    {
-     "date": "2026-10-19",
-     "appearances": 9
-    },
-    {
-     "date": "2026-11-29",
-     "appearances": 10
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 11
-    },
-    {
-     "date": "2026-12-01",
-     "appearances": 11
-    }
-   ]
-  },
-  {
    "loot_en": "Zwiadowka Sp. z o.o",
    "loot_cn": "侦察兵",
    "category": "brand",
@@ -2172,6 +2196,26 @@
     },
     {
      "date": "2026-10-29",
+     "appearances": 16
+    }
+   ]
+  },
+  {
+   "loot_en": "Skill Mods",
+   "loot_cn": "技能模块※",
+   "category": "slot",
+   "icon": "assets/icons/gear/skillmod.png",
+   "dates": [
+    {
+     "date": "2026-10-02",
+     "appearances": 12
+    },
+    {
+     "date": "2026-10-14",
+     "appearances": 13
+    },
+    {
+     "date": "2026-12-07",
      "appearances": 16
     }
    ]
@@ -2313,22 +2357,6 @@
     {
      "date": "2026-11-25",
      "appearances": 19
-    }
-   ]
-  },
-  {
-   "loot_en": "Skill Mods",
-   "loot_cn": "技能模块※",
-   "category": "slot",
-   "icon": "assets/icons/gear/skillmod.png",
-   "dates": [
-    {
-     "date": "2026-10-02",
-     "appearances": 12
-    },
-    {
-     "date": "2026-10-14",
-     "appearances": 13
     }
    ]
   },

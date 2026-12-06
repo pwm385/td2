@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-07",
+ "page_date": "2026-12-07",
+ "fetched_at": "2026-12-07T00:59:34+08:00",
+ "updated": "06 Dec · 09:01",
+ "rotation_week": {
+  "start": "2026-12-01",
+  "end": "2026-12-07"
+ },
+ "missions": [
+  {
+   "loot_en": "China Light Industries",
+   "loot_cn": "中国光能工业公司",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 10,
+   "last_seen": "2026-12-06",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/chinalightindustriescorporation.png?v=1791196677",
+   "icon": "assets/icons/brandsets/chinalightindustriescorporation.png",
+   "mission": "Wall Street",
+   "mission_cn": "华尔街",
+   "faction": "Rikers",
+   "faction_cn": "赖克斯帮"
+  },
+  {
+   "loot_en": "Skill Mods",
+   "loot_cn": "技能模块※",
+   "category": "slot",
+   "uncertain": true,
+   "appearances": 16,
+   "last_seen": "2026-12-06",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/skillmod.png?v=1791196680",
+   "icon": "assets/icons/gear/skillmod.png",
+   "mission": "Roosevelt Island",
+   "mission_cn": "罗斯福岛",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  },
+  {
+   "loot_en": "Gear Mods",
+   "loot_cn": "装备模块※",
+   "category": "slot",
+   "uncertain": true,
+   "appearances": 24,
+   "last_seen": "2026-12-06",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/gearmod.png?v=1791196679",
+   "icon": "assets/icons/gear/gearmod.png",
+   "mission": "DCD Headquarters",
+   "mission_cn": "DCD 总部",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  },
+  {
+   "loot_en": "Gloves",
+   "loot_cn": "手套",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 18,
+   "last_seen": "2026-12-06",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/gloves.png?v=1791196680",
+   "icon": "assets/icons/gear/gloves.png",
+   "mission": "Air & Space Museum",
+   "mission_cn": "航空航天博物馆",
+   "faction": "True Sons",
+   "faction_cn": "真实之子"
+  },
+  {
+   "loot_en": "Palisade Steelworks",
+   "loot_cn": "栅栏钢铁厂※",
+   "category": "brand",
+   "uncertain": true,
+   "appearances": 13,
+   "last_seen": "2026-12-06",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/palisadesteelworks.png?v=1791196678",
+   "icon": "assets/icons/brandsets/palisadesteelworks.png",
+   "mission": "District Union Arena",
+   "mission_cn": "区联盟竞技场",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  }
+ ],
+ "caches": [
+  {
+   "loot_en": "Gloves",
+   "loot_cn": "手套",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 37,
+   "last_seen": "2026-12-06",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/gloves.png",
+   "icon": "assets/icons/gear/gloves.png",
+   "name": "Prototype Gear Cache",
+   "name_cn": "原型装备缓存"
+  },
+  {
+   "loot_en": "Rifles",
+   "loot_cn": "步枪",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 37,
+   "last_seen": "2026-12-06",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/rifle.png",
+   "icon": "assets/icons/weapons/rifle.png",
+   "name": "Prototype Weapon Cache",
+   "name_cn": "原型武器缓存"
+  }
+ ],
+ "unknown_names": []
+}
