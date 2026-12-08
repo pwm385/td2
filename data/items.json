@@ -689,6 +689,50 @@
    ]
   },
   {
+   "loot_en": "Holsters",
+   "loot_cn": "枪套",
+   "category": "slot",
+   "icon": "assets/icons/gear/holster.png",
+   "dates": [
+    {
+     "date": "2026-10-07",
+     "appearances": 22
+    },
+    {
+     "date": "2026-10-26",
+     "appearances": 23
+    },
+    {
+     "date": "2026-11-07",
+     "appearances": 25
+    },
+    {
+     "date": "2026-11-08",
+     "appearances": 25
+    },
+    {
+     "date": "2026-11-09",
+     "appearances": 26
+    },
+    {
+     "date": "2026-11-13",
+     "appearances": 27
+    },
+    {
+     "date": "2026-11-14",
+     "appearances": 28
+    },
+    {
+     "date": "2026-11-18",
+     "appearances": 29
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 33
+    }
+   ]
+  },
+  {
    "loot_en": "Kneepad",
    "loot_cn": "护膝",
    "category": "slot",
@@ -857,6 +901,46 @@
    ]
   },
   {
+   "loot_en": "MMRs",
+   "loot_cn": "精确射手步枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/mmr.png",
+   "dates": [
+    {
+     "date": "2026-10-03",
+     "appearances": 20
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 21
+    },
+    {
+     "date": "2026-10-24",
+     "appearances": 22
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 24
+    },
+    {
+     "date": "2026-11-12",
+     "appearances": 25
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 27
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 27
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 29
+    }
+   ]
+  },
+  {
    "loot_en": "Heartbreaker",
    "loot_cn": "碎心者※",
    "category": "set",
@@ -937,42 +1021,42 @@
    ]
   },
   {
-   "loot_en": "Holsters",
-   "loot_cn": "枪套",
-   "category": "slot",
-   "icon": "assets/icons/gear/holster.png",
+   "loot_en": "Petrov Defense Group",
+   "loot_cn": "彼得罗夫防御集团",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
    "dates": [
     {
-     "date": "2026-10-07",
-     "appearances": 22
+     "date": "2026-10-09",
+     "appearances": 13
     },
     {
-     "date": "2026-10-26",
+     "date": "2026-10-10",
+     "appearances": 14
+    },
+    {
+     "date": "2026-10-19",
+     "appearances": 15
+    },
+    {
+     "date": "2026-10-20",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-01",
+     "appearances": 17
+    },
+    {
+     "date": "2026-11-02",
+     "appearances": 18
+    },
+    {
+     "date": "2026-11-28",
+     "appearances": 19
+    },
+    {
+     "date": "2026-12-09",
      "appearances": 23
-    },
-    {
-     "date": "2026-11-07",
-     "appearances": 25
-    },
-    {
-     "date": "2026-11-08",
-     "appearances": 25
-    },
-    {
-     "date": "2026-11-09",
-     "appearances": 26
-    },
-    {
-     "date": "2026-11-13",
-     "appearances": 27
-    },
-    {
-     "date": "2026-11-14",
-     "appearances": 28
-    },
-    {
-     "date": "2026-11-18",
-     "appearances": 29
     }
    ]
   },
@@ -1089,42 +1173,6 @@
    ]
   },
   {
-   "loot_en": "MMRs",
-   "loot_cn": "精确射手步枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/mmr.png",
-   "dates": [
-    {
-     "date": "2026-10-03",
-     "appearances": 20
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 21
-    },
-    {
-     "date": "2026-10-24",
-     "appearances": 22
-    },
-    {
-     "date": "2026-11-03",
-     "appearances": 24
-    },
-    {
-     "date": "2026-11-12",
-     "appearances": 25
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 27
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 27
-    }
-   ]
-  },
-  {
    "loot_en": "Hunters Fury",
    "loot_cn": "猎人之怒※",
    "category": "set",
@@ -1229,42 +1277,6 @@
     {
      "date": "2026-11-21",
      "appearances": 30
-    }
-   ]
-  },
-  {
-   "loot_en": "Petrov Defense Group",
-   "loot_cn": "彼得罗夫防御集团",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
-   "dates": [
-    {
-     "date": "2026-10-09",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-10",
-     "appearances": 14
-    },
-    {
-     "date": "2026-10-19",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-20",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-01",
-     "appearances": 17
-    },
-    {
-     "date": "2026-11-02",
-     "appearances": 18
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 19
     }
    ]
   },
@@ -1445,6 +1457,38 @@
    ]
   },
   {
+   "loot_en": "Assault Rifle",
+   "loot_cn": "突击步枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/ar.png",
+   "dates": [
+    {
+     "date": "2026-10-04",
+     "appearances": 7
+    },
+    {
+     "date": "2026-10-25",
+     "appearances": 8
+    },
+    {
+     "date": "2026-11-10",
+     "appearances": 10
+    },
+    {
+     "date": "2026-11-11",
+     "appearances": 10
+    },
+    {
+     "date": "2026-11-14",
+     "appearances": 11
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 12
+    }
+   ]
+  },
+  {
    "loot_en": "Gila Guard",
    "loot_cn": "毒蜥守卫队",
    "category": "brand",
@@ -1473,6 +1517,38 @@
     {
      "date": "2026-11-21",
      "appearances": 16
+    }
+   ]
+  },
+  {
+   "loot_en": "Providence Defense",
+   "loot_cn": "天命防御公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/providencedefense.png",
+   "dates": [
+    {
+     "date": "2026-10-06",
+     "appearances": 14
+    },
+    {
+     "date": "2026-10-08",
+     "appearances": 15
+    },
+    {
+     "date": "2026-10-14",
+     "appearances": 16
+    },
+    {
+     "date": "2026-10-31",
+     "appearances": 18
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 19
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 20
     }
    ]
   },
@@ -1537,6 +1613,38 @@
     {
      "date": "2026-11-28",
      "appearances": 16
+    }
+   ]
+  },
+  {
+   "loot_en": "Hard Wired",
+   "loot_cn": "硬连线※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/hardwired.png",
+   "dates": [
+    {
+     "date": "2026-10-11",
+     "appearances": 15
+    },
+    {
+     "date": "2026-10-13",
+     "appearances": 16
+    },
+    {
+     "date": "2026-10-24",
+     "appearances": 17
+    },
+    {
+     "date": "2026-11-04",
+     "appearances": 19
+    },
+    {
+     "date": "2026-11-19",
+     "appearances": 20
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 22
     }
    ]
   },
@@ -1681,90 +1789,6 @@
     {
      "date": "2026-12-03",
      "appearances": 14
-    }
-   ]
-  },
-  {
-   "loot_en": "Assault Rifle",
-   "loot_cn": "突击步枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/ar.png",
-   "dates": [
-    {
-     "date": "2026-10-04",
-     "appearances": 7
-    },
-    {
-     "date": "2026-10-25",
-     "appearances": 8
-    },
-    {
-     "date": "2026-11-10",
-     "appearances": 10
-    },
-    {
-     "date": "2026-11-11",
-     "appearances": 10
-    },
-    {
-     "date": "2026-11-14",
-     "appearances": 11
-    }
-   ]
-  },
-  {
-   "loot_en": "Providence Defense",
-   "loot_cn": "天命防御公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/providencedefense.png",
-   "dates": [
-    {
-     "date": "2026-10-06",
-     "appearances": 14
-    },
-    {
-     "date": "2026-10-08",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-14",
-     "appearances": 16
-    },
-    {
-     "date": "2026-10-31",
-     "appearances": 18
-    },
-    {
-     "date": "2026-11-03",
-     "appearances": 19
-    }
-   ]
-  },
-  {
-   "loot_en": "Hard Wired",
-   "loot_cn": "硬连线※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/hardwired.png",
-   "dates": [
-    {
-     "date": "2026-10-11",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-13",
-     "appearances": 16
-    },
-    {
-     "date": "2026-10-24",
-     "appearances": 17
-    },
-    {
-     "date": "2026-11-04",
-     "appearances": 19
-    },
-    {
-     "date": "2026-11-19",
-     "appearances": 20
     }
    ]
   },
@@ -2389,6 +2413,22 @@
    ]
   },
   {
+   "loot_en": "Brazos de Arcabuz",
+   "loot_cn": "阿卡布兹之臂※",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/brazosdearcabuz.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 8
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 11
+    }
+   ]
+  },
+  {
    "loot_en": "Core Strength",
    "loot_cn": "核心力量※",
    "category": "set",
@@ -2561,18 +2601,6 @@
     {
      "date": "2026-12-03",
      "appearances": 3
-    }
-   ]
-  },
-  {
-   "loot_en": "Brazos de Arcabuz",
-   "loot_cn": "阿卡布兹之臂※",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/brazosdearcabuz.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 8
     }
    ]
   },
