@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-10",
+ "page_date": "2026-12-10",
+ "fetched_at": "2026-12-09T16:00:07+08:00",
+ "updated": "08 Dec · 09:01",
+ "rotation_week": {
+  "start": "2026-12-08",
+  "end": "2026-12-14"
+ },
+ "missions": [
+  {
+   "loot_en": "5.11 Tactical",
+   "loot_cn": "5.11 战术",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 19,
+   "last_seen": "2026-12-08",
+   "last_seen_en": "2 days ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/511tactical.png?v=1791196677",
+   "icon": "assets/icons/brandsets/511tactical.png",
+   "mission": "Stranded Tanker",
+   "mission_cn": "搁浅油轮",
+   "faction": "Cleaners",
+   "faction_cn": "清洁工"
+  },
+  {
+   "loot_en": "Breaking Point",
+   "loot_cn": "极限点※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 17,
+   "last_seen": "2026-12-08",
+   "last_seen_en": "2 days ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gearsets/breakingpoint.png?v=1791196680",
+   "icon": "assets/icons/gearsets/breakingpoint.png",
+   "mission": "ViewPoint Museum",
+   "mission_cn": "观点博物馆",
+   "faction": "True Sons",
+   "faction_cn": "真实之子"
+  },
+  {
+   "loot_en": "Cavalier",
+   "loot_cn": "骑士※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 17,
+   "last_seen": "2026-12-08",
+   "last_seen_en": "2 days ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gearsets/cavalier.png?v=1791196680",
+   "icon": "assets/icons/gearsets/cavalier.png",
+   "mission": "Jefferson Trade Center",
+   "mission_cn": "杰斐逊贸易中心",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Uzina Getica",
+   "loot_cn": "乌兹娜·格蒂卡※",
+   "category": "brand",
+   "uncertain": true,
+   "appearances": 16,
+   "last_seen": "2026-12-08",
+   "last_seen_en": "2 days ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/uzinagetica.png?v=1791196678",
+   "icon": "assets/icons/brandsets/uzinagetica.png",
+   "mission": "Bank Headquarters",
+   "mission_cn": "银行总部",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Holster",
+   "loot_cn": "枪套",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 20,
+   "last_seen": "2026-12-08",
+   "last_seen_en": "2 days ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/holster.png?v=1791196680",
+   "icon": "assets/icons/gear/holster.png",
+   "mission": "DCD Headquarters",
+   "mission_cn": "DCD 总部",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  }
+ ],
+ "caches": [
+  {
+   "loot_en": "Chest Pieces",
+   "loot_cn": "护甲",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 36,
+   "last_seen": "2026-12-08",
+   "last_seen_en": "2 days ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/chest.png",
+   "icon": "assets/icons/gear/chest.png",
+   "name": "Prototype Gear Cache",
+   "name_cn": "原型装备缓存"
+  },
+  {
+   "loot_en": "Rifles",
+   "loot_cn": "步枪",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 38,
+   "last_seen": "2026-12-08",
+   "last_seen_en": "2 days ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/rifle.png",
+   "icon": "assets/icons/weapons/rifle.png",
+   "name": "Prototype Weapon Cache",
+   "name_cn": "原型武器缓存"
+  }
+ ],
+ "unknown_names": []
+}
