@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-11",
+ "page_date": "2026-12-11",
+ "fetched_at": "2026-12-11T09:26:16+08:00",
+ "updated": "10 Dec · 09:01",
+ "rotation_week": {
+  "start": "2026-12-08",
+  "end": "2026-12-14"
+ },
+ "missions": [
+  {
+   "loot_en": "Mask",
+   "loot_cn": "面具",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 16,
+   "last_seen": "2026-12-10",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/mask.png?v=1791196680",
+   "icon": "assets/icons/gear/mask.png",
+   "mission": "Stranded Tanker",
+   "mission_cn": "搁浅油轮",
+   "faction": "Cleaners",
+   "faction_cn": "清洁工"
+  },
+  {
+   "loot_en": "Petrov Defense Group",
+   "loot_cn": "彼得罗夫防御集团",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 25,
+   "last_seen": "2026-12-10",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/petrovdefensegroup.png?v=1791196678",
+   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
+   "mission": "ViewPoint Museum",
+   "mission_cn": "观点博物馆",
+   "faction": "True Sons",
+   "faction_cn": "真实之子"
+  },
+  {
+   "loot_en": "Urban Lookout",
+   "loot_cn": "城市瞭望※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 15,
+   "last_seen": "2026-12-10",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/urbanlookout.png?v=1791196678",
+   "icon": "assets/icons/brandsets/urbanlookout.png",
+   "mission": "Jefferson Trade Center",
+   "mission_cn": "杰斐逊贸易中心",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Alps Summit Armaments",
+   "loot_cn": "阿尔卑斯山峰军事",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 17,
+   "last_seen": "2026-12-10",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/alpssummitarmaments.png?v=1791196677",
+   "icon": "assets/icons/brandsets/alpssummitarmaments.png",
+   "mission": "Bank Headquarters",
+   "mission_cn": "银行总部",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Hana-U Corporation",
+   "loot_cn": "哈瑙公司",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 17,
+   "last_seen": "2026-12-10",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/hanaucorporation.png?v=1791196678",
+   "icon": "assets/icons/brandsets/hanaucorporation.png",
+   "mission": "DCD Headquarters",
+   "mission_cn": "DCD 总部",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  }
+ ],
+ "caches": [
+  {
+   "loot_en": "Masks",
+   "loot_cn": "面具",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 45,
+   "last_seen": "2026-12-10",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/mask.png",
+   "icon": "assets/icons/gear/mask.png",
+   "name": "Prototype Gear Cache",
+   "name_cn": "原型装备缓存"
+  },
+  {
+   "loot_en": "MMRs",
+   "loot_cn": "精确射手步枪",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 30,
+   "last_seen": "2026-12-10",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/mmr.png",
+   "icon": "assets/icons/weapons/mmr.png",
+   "name": "Prototype Weapon Cache",
+   "name_cn": "原型武器缓存"
+  }
+ ],
+ "unknown_names": []
+}
