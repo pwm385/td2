@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-12",
+ "page_date": "2026-12-12",
+ "fetched_at": "2026-12-12T09:25:27+08:00",
+ "updated": "11 Dec · 09:01",
+ "rotation_week": {
+  "start": "2026-12-08",
+  "end": "2026-12-14"
+ },
+ "missions": [
+  {
+   "loot_en": "Fenris Group AB",
+   "loot_cn": "芬里斯集团公司",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 15,
+   "last_seen": "2026-12-11",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/fenrisgroupab.png?v=1791196677",
+   "icon": "assets/icons/brandsets/fenrisgroupab.png",
+   "mission": "Stranded Tanker",
+   "mission_cn": "搁浅油轮",
+   "faction": "Cleaners",
+   "faction_cn": "清洁工"
+  },
+  {
+   "loot_en": "SMG",
+   "loot_cn": "冲锋枪",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 17,
+   "last_seen": "2026-12-11",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/smg.png?v=1791196682",
+   "icon": "assets/icons/weapons/smg.png",
+   "mission": "ViewPoint Museum",
+   "mission_cn": "观点博物馆",
+   "faction": "True Sons",
+   "faction_cn": "真实之子"
+  },
+  {
+   "loot_en": "Marksman Rifle",
+   "loot_cn": null,
+   "category": "unknown",
+   "uncertain": false,
+   "appearances": 15,
+   "last_seen": "2026-12-11",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/mmr.png?v=1791196682",
+   "icon": "assets/icons/weapons/mmr.png",
+   "mission": "Jefferson Trade Center",
+   "mission_cn": "杰斐逊贸易中心",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Field General",
+   "loot_cn": null,
+   "category": "unknown",
+   "uncertain": false,
+   "appearances": 4,
+   "last_seen": "2026-12-11",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gearsets/fieldgeneral.png?v=1795767227",
+   "icon": "assets/icons/gearsets/fieldgeneral.png",
+   "mission": "Bank Headquarters",
+   "mission_cn": "银行总部",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Gloves",
+   "loot_cn": "手套",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 19,
+   "last_seen": "2026-12-11",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/gloves.png?v=1791196680",
+   "icon": "assets/icons/gear/gloves.png",
+   "mission": "DCD Headquarters",
+   "mission_cn": "DCD 总部",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  }
+ ],
+ "caches": [
+  {
+   "loot_en": "Holsters",
+   "loot_cn": "枪套",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 35,
+   "last_seen": "2026-12-11",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/holster.png",
+   "icon": "assets/icons/gear/holster.png",
+   "name": "Prototype Gear Cache",
+   "name_cn": "原型装备缓存"
+  },
+  {
+   "loot_en": "SMGs",
+   "loot_cn": "冲锋枪",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 27,
+   "last_seen": "2026-12-11",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/smg.png",
+   "icon": "assets/icons/weapons/smg.png",
+   "name": "Prototype Weapon Cache",
+   "name_cn": "原型武器缓存"
+  }
+ ],
+ "unknown_names": [
+  "Field General",
+  "Marksman Rifle"
+ ]
+}
