@@ -193,82 +193,6 @@
    ]
   },
   {
-   "loot_en": "Chest Pieces",
-   "loot_cn": "护甲",
-   "category": "slot",
-   "icon": "assets/icons/gear/chest.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 21
-    },
-    {
-     "date": "2026-10-03",
-     "appearances": 22
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 23
-    },
-    {
-     "date": "2026-10-11",
-     "appearances": 24
-    },
-    {
-     "date": "2026-10-12",
-     "appearances": 25
-    },
-    {
-     "date": "2026-10-14",
-     "appearances": 26
-    },
-    {
-     "date": "2026-10-16",
-     "appearances": 27
-    },
-    {
-     "date": "2026-10-19",
-     "appearances": 28
-    },
-    {
-     "date": "2026-11-03",
-     "appearances": 30
-    },
-    {
-     "date": "2026-11-26",
-     "appearances": 33
-    },
-    {
-     "date": "2026-11-27",
-     "appearances": 33
-    },
-    {
-     "date": "2026-11-29",
-     "appearances": 33
-    },
-    {
-     "date": "2026-11-30",
-     "appearances": 34
-    },
-    {
-     "date": "2026-12-01",
-     "appearances": 34
-    },
-    {
-     "date": "2026-12-04",
-     "appearances": 35
-    },
-    {
-     "date": "2026-12-05",
-     "appearances": 35
-    },
-    {
-     "date": "2026-12-10",
-     "appearances": 36
-    }
-   ]
-  },
-  {
    "loot_en": "Assault Rifles",
    "loot_cn": "突击步枪",
    "category": "slot",
@@ -341,6 +265,86 @@
     {
      "date": "2026-12-03",
      "appearances": 31
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 34
+    }
+   ]
+  },
+  {
+   "loot_en": "Chest Pieces",
+   "loot_cn": "护甲",
+   "category": "slot",
+   "icon": "assets/icons/gear/chest.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 21
+    },
+    {
+     "date": "2026-10-03",
+     "appearances": 22
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 23
+    },
+    {
+     "date": "2026-10-11",
+     "appearances": 24
+    },
+    {
+     "date": "2026-10-12",
+     "appearances": 25
+    },
+    {
+     "date": "2026-10-14",
+     "appearances": 26
+    },
+    {
+     "date": "2026-10-16",
+     "appearances": 27
+    },
+    {
+     "date": "2026-10-19",
+     "appearances": 28
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 30
+    },
+    {
+     "date": "2026-11-26",
+     "appearances": 33
+    },
+    {
+     "date": "2026-11-27",
+     "appearances": 33
+    },
+    {
+     "date": "2026-11-29",
+     "appearances": 33
+    },
+    {
+     "date": "2026-11-30",
+     "appearances": 34
+    },
+    {
+     "date": "2026-12-01",
+     "appearances": 34
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 35
+    },
+    {
+     "date": "2026-12-05",
+     "appearances": 35
+    },
+    {
+     "date": "2026-12-10",
+     "appearances": 36
     }
    ]
   },
@@ -1097,6 +1101,46 @@
    ]
   },
   {
+   "loot_en": "Backpacks",
+   "loot_cn": "背包",
+   "category": "slot",
+   "icon": "assets/icons/gear/backpack.png",
+   "dates": [
+    {
+     "date": "2026-10-08",
+     "appearances": 24
+    },
+    {
+     "date": "2026-11-01",
+     "appearances": 25
+    },
+    {
+     "date": "2026-11-02",
+     "appearances": 26
+    },
+    {
+     "date": "2026-11-10",
+     "appearances": 27
+    },
+    {
+     "date": "2026-11-11",
+     "appearances": 27
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 30
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 30
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 33
+    }
+   ]
+  },
+  {
    "loot_en": "LMGs",
    "loot_cn": "轻机枪",
    "category": "slot",
@@ -1313,42 +1357,6 @@
     {
      "date": "2026-12-05",
      "appearances": 19
-    }
-   ]
-  },
-  {
-   "loot_en": "Backpacks",
-   "loot_cn": "背包",
-   "category": "slot",
-   "icon": "assets/icons/gear/backpack.png",
-   "dates": [
-    {
-     "date": "2026-10-08",
-     "appearances": 24
-    },
-    {
-     "date": "2026-11-01",
-     "appearances": 25
-    },
-    {
-     "date": "2026-11-02",
-     "appearances": 26
-    },
-    {
-     "date": "2026-11-10",
-     "appearances": 27
-    },
-    {
-     "date": "2026-11-11",
-     "appearances": 27
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 30
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 30
     }
    ]
   },
@@ -1785,6 +1793,38 @@
    ]
   },
   {
+   "loot_en": "Cavalier",
+   "loot_cn": "骑士※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/cavalier.png",
+   "dates": [
+    {
+     "date": "2026-10-18",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-04",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-08",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-09",
+     "appearances": 15
+    },
+    {
+     "date": "2026-12-10",
+     "appearances": 17
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 18
+    }
+   ]
+  },
+  {
    "loot_en": "Uzina Getica",
    "loot_cn": "乌兹娜·格蒂卡※",
    "category": "brand",
@@ -1869,6 +1909,34 @@
     {
      "date": "2026-12-11",
      "appearances": 17
+    }
+   ]
+  },
+  {
+   "loot_en": "Rigger",
+   "loot_cn": "索具工※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/rigger.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 8
+    },
+    {
+     "date": "2026-10-21",
+     "appearances": 9
+    },
+    {
+     "date": "2026-10-31",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-14",
+     "appearances": 12
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 13
     }
    ]
   },
@@ -1985,30 +2053,58 @@
    ]
   },
   {
-   "loot_en": "Cavalier",
-   "loot_cn": "骑士※",
+   "loot_en": "Breaking Point",
+   "loot_cn": "极限点※",
    "category": "set",
-   "icon": "assets/icons/gearsets/cavalier.png",
+   "icon": "assets/icons/gearsets/breakingpoint.png",
    "dates": [
     {
-     "date": "2026-10-18",
-     "appearances": 11
+     "date": "2026-10-14",
+     "appearances": 12
     },
     {
-     "date": "2026-11-04",
+     "date": "2026-10-19",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-22",
      "appearances": 14
-    },
-    {
-     "date": "2026-11-08",
-     "appearances": 14
-    },
-    {
-     "date": "2026-11-09",
-     "appearances": 15
     },
     {
      "date": "2026-12-10",
      "appearances": 17
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 18
+    }
+   ]
+  },
+  {
+   "loot_en": "Belstone Armory",
+   "loot_cn": "贝尔斯通军火",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/belstonearmory.png",
+   "dates": [
+    {
+     "date": "2026-10-16",
+     "appearances": 8
+    },
+    {
+     "date": "2026-10-30",
+     "appearances": 10
+    },
+    {
+     "date": "2026-11-13",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-14",
+     "appearances": 12
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 13
     }
    ]
   },
@@ -2037,30 +2133,6 @@
     {
      "date": "2026-12-05",
      "appearances": 16
-    }
-   ]
-  },
-  {
-   "loot_en": "Rigger",
-   "loot_cn": "索具工※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/rigger.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 8
-    },
-    {
-     "date": "2026-10-21",
-     "appearances": 9
-    },
-    {
-     "date": "2026-10-31",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-14",
-     "appearances": 12
     }
    ]
   },
@@ -2209,54 +2281,6 @@
    ]
   },
   {
-   "loot_en": "Breaking Point",
-   "loot_cn": "极限点※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/breakingpoint.png",
-   "dates": [
-    {
-     "date": "2026-10-14",
-     "appearances": 12
-    },
-    {
-     "date": "2026-10-19",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-22",
-     "appearances": 14
-    },
-    {
-     "date": "2026-12-10",
-     "appearances": 17
-    }
-   ]
-  },
-  {
-   "loot_en": "Belstone Armory",
-   "loot_cn": "贝尔斯通军火",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/belstonearmory.png",
-   "dates": [
-    {
-     "date": "2026-10-16",
-     "appearances": 8
-    },
-    {
-     "date": "2026-10-30",
-     "appearances": 10
-    },
-    {
-     "date": "2026-11-13",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-14",
-     "appearances": 12
-    }
-   ]
-  },
-  {
    "loot_en": "Sokolov Concern",
    "loot_cn": "索寇罗夫企业",
    "category": "brand",
@@ -2381,6 +2405,26 @@
     {
      "date": "2026-10-25",
      "appearances": 6
+    }
+   ]
+  },
+  {
+   "loot_en": "Hotshot",
+   "loot_cn": "神枪手※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/hotshot.png",
+   "dates": [
+    {
+     "date": "2026-10-05",
+     "appearances": 7
+    },
+    {
+     "date": "2026-11-28",
+     "appearances": 8
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 10
     }
    ]
   },
@@ -2549,22 +2593,6 @@
     {
      "date": "2026-11-07",
      "appearances": 11
-    }
-   ]
-  },
-  {
-   "loot_en": "Hotshot",
-   "loot_cn": "神枪手※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/hotshot.png",
-   "dates": [
-    {
-     "date": "2026-10-05",
-     "appearances": 7
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 8
     }
    ]
   },
