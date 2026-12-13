@@ -189,6 +189,10 @@
     {
      "date": "2026-12-11",
      "appearances": 45
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 46
     }
    ]
   },
@@ -477,6 +481,114 @@
     {
      "date": "2026-12-10",
      "appearances": 38
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 39
+    }
+   ]
+  },
+  {
+   "loot_en": "Grupo Sombra S.A.",
+   "loot_cn": "影子军团股份有限公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/gruposombrasa.png",
+   "dates": [
+    {
+     "date": "2026-10-09",
+     "appearances": 11
+    },
+    {
+     "date": "2026-10-15",
+     "appearances": 12
+    },
+    {
+     "date": "2026-10-27",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-22",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-23",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-24",
+     "appearances": 16
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 19
+    },
+    {
+     "date": "2026-12-05",
+     "appearances": 19
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 20
+    }
+   ]
+  },
+  {
+   "loot_en": "Alps Summit Armaments",
+   "loot_cn": "阿尔卑斯山峰军事",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/alpssummitarmaments.png",
+   "dates": [
+    {
+     "date": "2026-10-28",
+     "appearances": 9
+    },
+    {
+     "date": "2026-10-29",
+     "appearances": 10
+    },
+    {
+     "date": "2026-10-31",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-08",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-09",
+     "appearances": 12
+    },
+    {
+     "date": "2026-11-13",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-22",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-23",
+     "appearances": 15
+    },
+    {
+     "date": "2026-11-24",
+     "appearances": 15
+    },
+    {
+     "date": "2026-12-11",
+     "appearances": 17
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 18
     }
    ]
   },
@@ -573,102 +685,6 @@
     {
      "date": "2026-12-12",
      "appearances": 35
-    }
-   ]
-  },
-  {
-   "loot_en": "Grupo Sombra S.A.",
-   "loot_cn": "影子军团股份有限公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/gruposombrasa.png",
-   "dates": [
-    {
-     "date": "2026-10-09",
-     "appearances": 11
-    },
-    {
-     "date": "2026-10-15",
-     "appearances": 12
-    },
-    {
-     "date": "2026-10-27",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-22",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-23",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-24",
-     "appearances": 16
-    },
-    {
-     "date": "2026-12-04",
-     "appearances": 19
-    },
-    {
-     "date": "2026-12-05",
-     "appearances": 19
-    }
-   ]
-  },
-  {
-   "loot_en": "Alps Summit Armaments",
-   "loot_cn": "阿尔卑斯山峰军事",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/alpssummitarmaments.png",
-   "dates": [
-    {
-     "date": "2026-10-28",
-     "appearances": 9
-    },
-    {
-     "date": "2026-10-29",
-     "appearances": 10
-    },
-    {
-     "date": "2026-10-31",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-08",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-09",
-     "appearances": 12
-    },
-    {
-     "date": "2026-11-13",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-22",
-     "appearances": 14
-    },
-    {
-     "date": "2026-11-23",
-     "appearances": 15
-    },
-    {
-     "date": "2026-11-24",
-     "appearances": 15
-    },
-    {
-     "date": "2026-12-11",
-     "appearances": 17
     }
    ]
   },
@@ -1505,6 +1521,38 @@
    ]
   },
   {
+   "loot_en": "Skill Mods",
+   "loot_cn": "技能模块※",
+   "category": "slot",
+   "icon": "assets/icons/gear/skillmod.png",
+   "dates": [
+    {
+     "date": "2026-10-02",
+     "appearances": 12
+    },
+    {
+     "date": "2026-10-14",
+     "appearances": 13
+    },
+    {
+     "date": "2026-12-06",
+     "appearances": 15
+    },
+    {
+     "date": "2026-12-07",
+     "appearances": 16
+    },
+    {
+     "date": "2026-12-08",
+     "appearances": 16
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 17
+    }
+   ]
+  },
+  {
    "loot_en": "Urban Lookout",
    "loot_cn": "城市瞭望※",
    "category": "set",
@@ -1793,6 +1841,38 @@
    ]
   },
   {
+   "loot_en": "Breaking Point",
+   "loot_cn": "极限点※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/breakingpoint.png",
+   "dates": [
+    {
+     "date": "2026-10-14",
+     "appearances": 12
+    },
+    {
+     "date": "2026-10-19",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-22",
+     "appearances": 14
+    },
+    {
+     "date": "2026-12-10",
+     "appearances": 17
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 18
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 19
+    }
+   ]
+  },
+  {
    "loot_en": "Cavalier",
    "loot_cn": "骑士※",
    "category": "set",
@@ -1941,34 +2021,6 @@
    ]
   },
   {
-   "loot_en": "Skill Mods",
-   "loot_cn": "技能模块※",
-   "category": "slot",
-   "icon": "assets/icons/gear/skillmod.png",
-   "dates": [
-    {
-     "date": "2026-10-02",
-     "appearances": 12
-    },
-    {
-     "date": "2026-10-14",
-     "appearances": 13
-    },
-    {
-     "date": "2026-12-06",
-     "appearances": 15
-    },
-    {
-     "date": "2026-12-07",
-     "appearances": 16
-    },
-    {
-     "date": "2026-12-08",
-     "appearances": 16
-    }
-   ]
-  },
-  {
    "loot_en": "Kneepads",
    "loot_cn": "护膝",
    "category": "slot",
@@ -2049,34 +2101,6 @@
     {
      "date": "2026-12-12",
      "appearances": 17
-    }
-   ]
-  },
-  {
-   "loot_en": "Breaking Point",
-   "loot_cn": "极限点※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/breakingpoint.png",
-   "dates": [
-    {
-     "date": "2026-10-14",
-     "appearances": 12
-    },
-    {
-     "date": "2026-10-19",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-22",
-     "appearances": 14
-    },
-    {
-     "date": "2026-12-10",
-     "appearances": 17
-    },
-    {
-     "date": "2026-12-13",
-     "appearances": 18
     }
    ]
   },
@@ -2329,6 +2353,30 @@
    ]
   },
   {
+   "loot_en": "Field General",
+   "loot_cn": null,
+   "category": "unknown",
+   "icon": "assets/icons/gearsets/fieldgeneral.png",
+   "dates": [
+    {
+     "date": "2026-12-02",
+     "appearances": 3
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 3
+    },
+    {
+     "date": "2026-12-12",
+     "appearances": 4
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 5
+    }
+   ]
+  },
+  {
    "loot_en": "Measured Assembly",
    "loot_cn": "度量装配※",
    "category": "set",
@@ -2525,26 +2573,6 @@
     {
      "date": "2026-11-18",
      "appearances": 16
-    }
-   ]
-  },
-  {
-   "loot_en": "Field General",
-   "loot_cn": null,
-   "category": "unknown",
-   "icon": "assets/icons/gearsets/fieldgeneral.png",
-   "dates": [
-    {
-     "date": "2026-12-02",
-     "appearances": 3
-    },
-    {
-     "date": "2026-12-03",
-     "appearances": 3
-    },
-    {
-     "date": "2026-12-12",
-     "appearances": 4
     }
    ]
   },
