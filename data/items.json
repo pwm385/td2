@@ -1,6 +1,102 @@
 {
  "items": [
   {
+   "loot_en": "Masks",
+   "loot_cn": "面具",
+   "category": "slot",
+   "icon": "assets/icons/gear/mask.png",
+   "dates": [
+    {
+     "date": "2026-09-30",
+     "appearances": 26
+    },
+    {
+     "date": "2026-10-04",
+     "appearances": 27
+    },
+    {
+     "date": "2026-10-05",
+     "appearances": 28
+    },
+    {
+     "date": "2026-10-06",
+     "appearances": 29
+    },
+    {
+     "date": "2026-10-17",
+     "appearances": 30
+    },
+    {
+     "date": "2026-10-18",
+     "appearances": 31
+    },
+    {
+     "date": "2026-10-22",
+     "appearances": 32
+    },
+    {
+     "date": "2026-10-24",
+     "appearances": 33
+    },
+    {
+     "date": "2026-10-25",
+     "appearances": 34
+    },
+    {
+     "date": "2026-10-28",
+     "appearances": 35
+    },
+    {
+     "date": "2026-10-29",
+     "appearances": 36
+    },
+    {
+     "date": "2026-11-05",
+     "appearances": 37
+    },
+    {
+     "date": "2026-11-06",
+     "appearances": 37
+    },
+    {
+     "date": "2026-11-12",
+     "appearances": 38
+    },
+    {
+     "date": "2026-11-19",
+     "appearances": 39
+    },
+    {
+     "date": "2026-11-22",
+     "appearances": 39
+    },
+    {
+     "date": "2026-11-23",
+     "appearances": 40
+    },
+    {
+     "date": "2026-11-24",
+     "appearances": 40
+    },
+    {
+     "date": "2026-11-25",
+     "appearances": 41
+    },
+    {
+     "date": "2026-11-28",
+     "appearances": 42
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 45
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 46
+    }
+   ]
+  },
+  {
    "loot_en": "Gloves",
    "loot_cn": "手套",
    "category": "slot",
@@ -93,106 +189,6 @@
     {
      "date": "2026-12-08",
      "appearances": 37
-    },
-    {
-     "date": "2026-12-12",
-     "appearances": 19
-    }
-   ]
-  },
-  {
-   "loot_en": "Masks",
-   "loot_cn": "面具",
-   "category": "slot",
-   "icon": "assets/icons/gear/mask.png",
-   "dates": [
-    {
-     "date": "2026-09-30",
-     "appearances": 26
-    },
-    {
-     "date": "2026-10-04",
-     "appearances": 27
-    },
-    {
-     "date": "2026-10-05",
-     "appearances": 28
-    },
-    {
-     "date": "2026-10-06",
-     "appearances": 29
-    },
-    {
-     "date": "2026-10-17",
-     "appearances": 30
-    },
-    {
-     "date": "2026-10-18",
-     "appearances": 31
-    },
-    {
-     "date": "2026-10-22",
-     "appearances": 32
-    },
-    {
-     "date": "2026-10-24",
-     "appearances": 33
-    },
-    {
-     "date": "2026-10-25",
-     "appearances": 34
-    },
-    {
-     "date": "2026-10-28",
-     "appearances": 35
-    },
-    {
-     "date": "2026-10-29",
-     "appearances": 36
-    },
-    {
-     "date": "2026-11-05",
-     "appearances": 37
-    },
-    {
-     "date": "2026-11-06",
-     "appearances": 37
-    },
-    {
-     "date": "2026-11-12",
-     "appearances": 38
-    },
-    {
-     "date": "2026-11-19",
-     "appearances": 39
-    },
-    {
-     "date": "2026-11-22",
-     "appearances": 39
-    },
-    {
-     "date": "2026-11-23",
-     "appearances": 40
-    },
-    {
-     "date": "2026-11-24",
-     "appearances": 40
-    },
-    {
-     "date": "2026-11-25",
-     "appearances": 41
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 42
-    },
-    {
-     "date": "2026-12-11",
-     "appearances": 45
-    },
-    {
-     "date": "2026-12-14",
-     "appearances": 46
     }
    ]
   },
@@ -271,8 +267,8 @@
      "appearances": 31
     },
     {
-     "date": "2026-12-13",
-     "appearances": 34
+     "date": "2026-12-12",
+     "appearances": 33
     }
    ]
   },
@@ -353,6 +349,78 @@
    ]
   },
   {
+   "loot_en": "Rifles",
+   "loot_cn": "步枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/rifle.png",
+   "dates": [
+    {
+     "date": "2026-10-01",
+     "appearances": 23
+    },
+    {
+     "date": "2026-10-05",
+     "appearances": 24
+    },
+    {
+     "date": "2026-10-06",
+     "appearances": 25
+    },
+    {
+     "date": "2026-10-08",
+     "appearances": 26
+    },
+    {
+     "date": "2026-10-13",
+     "appearances": 27
+    },
+    {
+     "date": "2026-10-17",
+     "appearances": 28
+    },
+    {
+     "date": "2026-10-21",
+     "appearances": 29
+    },
+    {
+     "date": "2026-10-27",
+     "appearances": 30
+    },
+    {
+     "date": "2026-12-04",
+     "appearances": 36
+    },
+    {
+     "date": "2026-12-05",
+     "appearances": 36
+    },
+    {
+     "date": "2026-12-06",
+     "appearances": 36
+    },
+    {
+     "date": "2026-12-07",
+     "appearances": 37
+    },
+    {
+     "date": "2026-12-08",
+     "appearances": 37
+    },
+    {
+     "date": "2026-12-10",
+     "appearances": 38
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 38
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 39
+    }
+   ]
+  },
+  {
    "loot_en": "Shotguns",
    "loot_cn": "霰弹枪",
    "category": "slot",
@@ -421,74 +489,6 @@
    ]
   },
   {
-   "loot_en": "Rifles",
-   "loot_cn": "步枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/rifle.png",
-   "dates": [
-    {
-     "date": "2026-10-01",
-     "appearances": 23
-    },
-    {
-     "date": "2026-10-05",
-     "appearances": 24
-    },
-    {
-     "date": "2026-10-06",
-     "appearances": 25
-    },
-    {
-     "date": "2026-10-08",
-     "appearances": 26
-    },
-    {
-     "date": "2026-10-13",
-     "appearances": 27
-    },
-    {
-     "date": "2026-10-17",
-     "appearances": 28
-    },
-    {
-     "date": "2026-10-21",
-     "appearances": 29
-    },
-    {
-     "date": "2026-10-27",
-     "appearances": 30
-    },
-    {
-     "date": "2026-12-04",
-     "appearances": 36
-    },
-    {
-     "date": "2026-12-05",
-     "appearances": 36
-    },
-    {
-     "date": "2026-12-06",
-     "appearances": 36
-    },
-    {
-     "date": "2026-12-07",
-     "appearances": 37
-    },
-    {
-     "date": "2026-12-08",
-     "appearances": 37
-    },
-    {
-     "date": "2026-12-10",
-     "appearances": 38
-    },
-    {
-     "date": "2026-12-14",
-     "appearances": 39
-    }
-   ]
-  },
-  {
    "loot_en": "Grupo Sombra S.A.",
    "loot_cn": "影子军团股份有限公司",
    "category": "brand",
@@ -532,6 +532,10 @@
     },
     {
      "date": "2026-12-05",
+     "appearances": 19
+    },
+    {
+     "date": "2026-12-13",
      "appearances": 19
     },
     {
@@ -583,7 +587,7 @@
      "appearances": 15
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-12-13",
      "appearances": 17
     },
     {
@@ -637,54 +641,6 @@
     {
      "date": "2026-11-27",
      "appearances": 21
-    }
-   ]
-  },
-  {
-   "loot_en": "Holsters",
-   "loot_cn": "枪套",
-   "category": "slot",
-   "icon": "assets/icons/gear/holster.png",
-   "dates": [
-    {
-     "date": "2026-10-07",
-     "appearances": 22
-    },
-    {
-     "date": "2026-10-26",
-     "appearances": 23
-    },
-    {
-     "date": "2026-11-07",
-     "appearances": 25
-    },
-    {
-     "date": "2026-11-08",
-     "appearances": 25
-    },
-    {
-     "date": "2026-11-09",
-     "appearances": 26
-    },
-    {
-     "date": "2026-11-13",
-     "appearances": 27
-    },
-    {
-     "date": "2026-11-14",
-     "appearances": 28
-    },
-    {
-     "date": "2026-11-18",
-     "appearances": 29
-    },
-    {
-     "date": "2026-12-09",
-     "appearances": 33
-    },
-    {
-     "date": "2026-12-12",
-     "appearances": 35
     }
    ]
   },
@@ -865,90 +821,46 @@
    ]
   },
   {
-   "loot_en": "MMRs",
-   "loot_cn": "精确射手步枪",
+   "loot_en": "Holsters",
+   "loot_cn": "枪套",
    "category": "slot",
-   "icon": "assets/icons/weapons/mmr.png",
+   "icon": "assets/icons/gear/holster.png",
    "dates": [
     {
-     "date": "2026-10-03",
-     "appearances": 20
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 21
-    },
-    {
-     "date": "2026-10-24",
+     "date": "2026-10-07",
      "appearances": 22
     },
     {
-     "date": "2026-11-03",
-     "appearances": 24
-    },
-    {
-     "date": "2026-11-12",
-     "appearances": 25
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 27
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 27
-    },
-    {
-     "date": "2026-12-09",
-     "appearances": 29
-    },
-    {
-     "date": "2026-12-11",
-     "appearances": 30
-    }
-   ]
-  },
-  {
-   "loot_en": "Petrov Defense Group",
-   "loot_cn": "彼得罗夫防御集团",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
-   "dates": [
-    {
-     "date": "2026-10-09",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-10",
-     "appearances": 14
-    },
-    {
-     "date": "2026-10-19",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-20",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-01",
-     "appearances": 17
-    },
-    {
-     "date": "2026-11-02",
-     "appearances": 18
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 19
-    },
-    {
-     "date": "2026-12-09",
+     "date": "2026-10-26",
      "appearances": 23
     },
     {
-     "date": "2026-12-11",
+     "date": "2026-11-07",
      "appearances": 25
+    },
+    {
+     "date": "2026-11-08",
+     "appearances": 25
+    },
+    {
+     "date": "2026-11-09",
+     "appearances": 26
+    },
+    {
+     "date": "2026-11-13",
+     "appearances": 27
+    },
+    {
+     "date": "2026-11-14",
+     "appearances": 28
+    },
+    {
+     "date": "2026-11-18",
+     "appearances": 29
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 33
     }
    ]
   },
@@ -1033,6 +945,46 @@
     {
      "date": "2026-12-03",
      "appearances": 15
+    }
+   ]
+  },
+  {
+   "loot_en": "MMRs",
+   "loot_cn": "精确射手步枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/mmr.png",
+   "dates": [
+    {
+     "date": "2026-10-03",
+     "appearances": 20
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 21
+    },
+    {
+     "date": "2026-10-24",
+     "appearances": 22
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 24
+    },
+    {
+     "date": "2026-11-12",
+     "appearances": 25
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 27
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 27
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 29
     }
    ]
   },
@@ -1151,8 +1103,48 @@
      "appearances": 30
     },
     {
-     "date": "2026-12-13",
-     "appearances": 33
+     "date": "2026-12-12",
+     "appearances": 32
+    }
+   ]
+  },
+  {
+   "loot_en": "Petrov Defense Group",
+   "loot_cn": "彼得罗夫防御集团",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
+   "dates": [
+    {
+     "date": "2026-10-09",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-10",
+     "appearances": 14
+    },
+    {
+     "date": "2026-10-19",
+     "appearances": 15
+    },
+    {
+     "date": "2026-10-20",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-01",
+     "appearances": 17
+    },
+    {
+     "date": "2026-11-02",
+     "appearances": 18
+    },
+    {
+     "date": "2026-11-28",
+     "appearances": 19
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 23
     }
    ]
   },
@@ -1233,38 +1225,38 @@
    ]
   },
   {
-   "loot_en": "SMGs",
-   "loot_cn": "冲锋枪",
+   "loot_en": "Skill Mods",
+   "loot_cn": "技能模块※",
    "category": "slot",
-   "icon": "assets/icons/weapons/smg.png",
+   "icon": "assets/icons/gear/skillmod.png",
    "dates": [
     {
      "date": "2026-10-02",
-     "appearances": 22
+     "appearances": 12
     },
     {
-     "date": "2026-10-20",
-     "appearances": 23
+     "date": "2026-10-14",
+     "appearances": 13
     },
     {
-     "date": "2026-11-05",
-     "appearances": 25
+     "date": "2026-12-06",
+     "appearances": 15
     },
     {
-     "date": "2026-11-06",
-     "appearances": 25
+     "date": "2026-12-07",
+     "appearances": 16
     },
     {
-     "date": "2026-11-08",
-     "appearances": 25
+     "date": "2026-12-08",
+     "appearances": 16
     },
     {
-     "date": "2026-11-09",
-     "appearances": 26
+     "date": "2026-12-13",
+     "appearances": 16
     },
     {
-     "date": "2026-12-12",
-     "appearances": 27
+     "date": "2026-12-14",
+     "appearances": 17
     }
    ]
   },
@@ -1413,6 +1405,42 @@
    ]
   },
   {
+   "loot_en": "Breaking Point",
+   "loot_cn": "极限点※",
+   "category": "set",
+   "icon": "assets/icons/gearsets/breakingpoint.png",
+   "dates": [
+    {
+     "date": "2026-10-14",
+     "appearances": 12
+    },
+    {
+     "date": "2026-10-19",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-22",
+     "appearances": 14
+    },
+    {
+     "date": "2026-12-10",
+     "appearances": 17
+    },
+    {
+     "date": "2026-12-12",
+     "appearances": 17
+    },
+    {
+     "date": "2026-12-13",
+     "appearances": 18
+    },
+    {
+     "date": "2026-12-14",
+     "appearances": 19
+    }
+   ]
+  },
+  {
    "loot_en": "Future Initiative",
    "loot_cn": "未来行动※",
    "category": "set",
@@ -1521,66 +1549,34 @@
    ]
   },
   {
-   "loot_en": "Skill Mods",
-   "loot_cn": "技能模块※",
+   "loot_en": "SMGs",
+   "loot_cn": "冲锋枪",
    "category": "slot",
-   "icon": "assets/icons/gear/skillmod.png",
+   "icon": "assets/icons/weapons/smg.png",
    "dates": [
     {
      "date": "2026-10-02",
-     "appearances": 12
+     "appearances": 22
     },
     {
-     "date": "2026-10-14",
-     "appearances": 13
+     "date": "2026-10-20",
+     "appearances": 23
     },
     {
-     "date": "2026-12-06",
-     "appearances": 15
+     "date": "2026-11-05",
+     "appearances": 25
     },
     {
-     "date": "2026-12-07",
-     "appearances": 16
+     "date": "2026-11-06",
+     "appearances": 25
     },
     {
-     "date": "2026-12-08",
-     "appearances": 16
+     "date": "2026-11-08",
+     "appearances": 25
     },
     {
-     "date": "2026-12-14",
-     "appearances": 17
-    }
-   ]
-  },
-  {
-   "loot_en": "Urban Lookout",
-   "loot_cn": "城市瞭望※",
-   "category": "set",
-   "icon": "assets/icons/brandsets/urbanlookout.png",
-   "dates": [
-    {
-     "date": "2026-10-03",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-01",
-     "appearances": 12
-    },
-    {
-     "date": "2026-11-02",
-     "appearances": 13
-    },
-    {
-     "date": "2026-12-02",
-     "appearances": 14
-    },
-    {
-     "date": "2026-12-03",
-     "appearances": 14
-    },
-    {
-     "date": "2026-12-11",
-     "appearances": 15
+     "date": "2026-11-09",
+     "appearances": 26
     }
    ]
   },
@@ -1841,38 +1837,6 @@
    ]
   },
   {
-   "loot_en": "Breaking Point",
-   "loot_cn": "极限点※",
-   "category": "set",
-   "icon": "assets/icons/gearsets/breakingpoint.png",
-   "dates": [
-    {
-     "date": "2026-10-14",
-     "appearances": 12
-    },
-    {
-     "date": "2026-10-19",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-22",
-     "appearances": 14
-    },
-    {
-     "date": "2026-12-10",
-     "appearances": 17
-    },
-    {
-     "date": "2026-12-13",
-     "appearances": 18
-    },
-    {
-     "date": "2026-12-14",
-     "appearances": 19
-    }
-   ]
-  },
-  {
    "loot_en": "Cavalier",
    "loot_cn": "骑士※",
    "category": "set",
@@ -1899,8 +1863,8 @@
      "appearances": 17
     },
     {
-     "date": "2026-12-13",
-     "appearances": 18
+     "date": "2026-12-12",
+     "appearances": 17
     }
    ]
   },
@@ -1965,34 +1929,6 @@
    ]
   },
   {
-   "loot_en": "Hana-U Corporation",
-   "loot_cn": "哈瑙公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/hanaucorporation.png",
-   "dates": [
-    {
-     "date": "2026-09-30",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 14
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 16
-    },
-    {
-     "date": "2026-12-11",
-     "appearances": 17
-    }
-   ]
-  },
-  {
    "loot_en": "Rigger",
    "loot_cn": "索具工※",
    "category": "set",
@@ -2015,8 +1951,8 @@
      "appearances": 12
     },
     {
-     "date": "2026-12-13",
-     "appearances": 13
+     "date": "2026-12-12",
+     "appearances": 12
     }
    ]
   },
@@ -2049,58 +1985,30 @@
    ]
   },
   {
-   "loot_en": "Mask",
-   "loot_cn": "面具",
-   "category": "slot",
-   "icon": "assets/icons/gear/mask.png",
+   "loot_en": "Urban Lookout",
+   "loot_cn": "城市瞭望※",
+   "category": "set",
+   "icon": "assets/icons/brandsets/urbanlookout.png",
    "dates": [
     {
-     "date": "2026-10-05",
-     "appearances": 10
-    },
-    {
-     "date": "2026-10-18",
+     "date": "2026-10-03",
      "appearances": 11
     },
     {
-     "date": "2026-11-18",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-19",
-     "appearances": 14
-    },
-    {
-     "date": "2026-12-11",
-     "appearances": 16
-    }
-   ]
-  },
-  {
-   "loot_en": "SMG",
-   "loot_cn": "冲锋枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/smg.png",
-   "dates": [
-    {
-     "date": "2026-10-06",
+     "date": "2026-11-01",
      "appearances": 12
     },
     {
-     "date": "2026-10-08",
+     "date": "2026-11-02",
      "appearances": 13
     },
     {
-     "date": "2026-10-15",
+     "date": "2026-12-02",
      "appearances": 14
     },
     {
-     "date": "2026-10-19",
-     "appearances": 15
-    },
-    {
-     "date": "2026-12-12",
-     "appearances": 17
+     "date": "2026-12-03",
+     "appearances": 14
     }
    ]
   },
@@ -2127,8 +2035,8 @@
      "appearances": 12
     },
     {
-     "date": "2026-12-13",
-     "appearances": 13
+     "date": "2026-12-12",
+     "appearances": 12
     }
    ]
   },
@@ -2161,6 +2069,30 @@
    ]
   },
   {
+   "loot_en": "Hana-U Corporation",
+   "loot_cn": "哈瑙公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/hanaucorporation.png",
+   "dates": [
+    {
+     "date": "2026-09-30",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 16
+    }
+   ]
+  },
+  {
    "loot_en": "Legatus S.p.A.",
    "loot_cn": "雷加图斯※",
    "category": "brand",
@@ -2181,6 +2113,54 @@
     {
      "date": "2026-11-09",
      "appearances": 19
+    }
+   ]
+  },
+  {
+   "loot_en": "Mask",
+   "loot_cn": "面具",
+   "category": "slot",
+   "icon": "assets/icons/gear/mask.png",
+   "dates": [
+    {
+     "date": "2026-10-05",
+     "appearances": 10
+    },
+    {
+     "date": "2026-10-18",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-18",
+     "appearances": 13
+    },
+    {
+     "date": "2026-11-19",
+     "appearances": 14
+    }
+   ]
+  },
+  {
+   "loot_en": "SMG",
+   "loot_cn": "冲锋枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/smg.png",
+   "dates": [
+    {
+     "date": "2026-10-06",
+     "appearances": 12
+    },
+    {
+     "date": "2026-10-08",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-15",
+     "appearances": 14
+    },
+    {
+     "date": "2026-10-19",
+     "appearances": 15
     }
    ]
   },
@@ -2367,7 +2347,7 @@
      "appearances": 3
     },
     {
-     "date": "2026-12-12",
+     "date": "2026-12-13",
      "appearances": 4
     },
     {
@@ -2471,8 +2451,8 @@
      "appearances": 8
     },
     {
-     "date": "2026-12-13",
-     "appearances": 10
+     "date": "2026-12-12",
+     "appearances": 9
     }
    ]
   },
@@ -2705,22 +2685,6 @@
    ]
   },
   {
-   "loot_en": "Marksman Rifle",
-   "loot_cn": null,
-   "category": "unknown",
-   "icon": "assets/icons/weapons/mmr.png",
-   "dates": [
-    {
-     "date": "2026-11-07",
-     "appearances": 14
-    },
-    {
-     "date": "2026-12-12",
-     "appearances": 15
-    }
-   ]
-  },
-  {
    "loot_en": "Golan Gear Ltd",
    "loot_cn": "戈兰装备有限公司",
    "category": "brand",
@@ -2749,22 +2713,6 @@
     {
      "date": "2026-11-11",
      "appearances": 3
-    }
-   ]
-  },
-  {
-   "loot_en": "Fenris Group AB",
-   "loot_cn": "芬里斯集团公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/fenrisgroupab.png",
-   "dates": [
-    {
-     "date": "2026-11-25",
-     "appearances": 13
-    },
-    {
-     "date": "2026-12-12",
-     "appearances": 15
     }
    ]
   },
@@ -2837,6 +2785,30 @@
     {
      "date": "2026-10-30",
      "appearances": 16
+    }
+   ]
+  },
+  {
+   "loot_en": "Marksman Rifle",
+   "loot_cn": null,
+   "category": "unknown",
+   "icon": "assets/icons/weapons/mmr.png",
+   "dates": [
+    {
+     "date": "2026-11-07",
+     "appearances": 14
+    }
+   ]
+  },
+  {
+   "loot_en": "Fenris Group AB",
+   "loot_cn": "芬里斯集团公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/fenrisgroupab.png",
+   "dates": [
+    {
+     "date": "2026-11-25",
+     "appearances": 13
     }
    ]
   }
