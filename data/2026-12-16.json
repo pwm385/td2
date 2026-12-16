@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-16",
+ "page_date": "2026-12-16",
+ "fetched_at": "2026-12-16T11:08:10+08:00",
+ "updated": "15 Dec · 09:01",
+ "rotation_week": {
+  "start": "2026-12-15",
+  "end": "2026-12-21"
+ },
+ "missions": [
+  {
+   "loot_en": "Grupo Sombra S.A.",
+   "loot_cn": "影子军团股份有限公司",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 21,
+   "last_seen": "2026-12-15",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/gruposombrasa.png?v=1791196678",
+   "icon": "assets/icons/brandsets/gruposombrasa.png",
+   "mission": "Pathway Park",
+   "mission_cn": "路径公园",
+   "faction": "Cleaners",
+   "faction_cn": "清洁工"
+  },
+  {
+   "loot_en": "Ortiz: Reficere",
+   "loot_cn": "奥提兹：重塑※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 19,
+   "last_seen": "2026-12-15",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gearsets/ortizreficere.png?v=1791196680",
+   "icon": "assets/icons/gearsets/ortizreficere.png",
+   "mission": "Camp White Oak",
+   "mission_cn": "白橡树营地",
+   "faction": "Black Tusk",
+   "faction_cn": "暗牙"
+  },
+  {
+   "loot_en": "Empress International",
+   "loot_cn": "女皇国际",
+   "category": "brand",
+   "uncertain": false,
+   "appearances": 14,
+   "last_seen": "2026-12-15",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/brandsets/empressinternational.png?v=1791196677",
+   "icon": "assets/icons/brandsets/empressinternational.png",
+   "mission": "Grand Washington Hotel",
+   "mission_cn": "华盛顿大酒店",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Core Strength",
+   "loot_cn": "核心力量※",
+   "category": "set",
+   "uncertain": true,
+   "appearances": 17,
+   "last_seen": "2026-12-15",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gearsets/corestrength.png?v=1791196680",
+   "icon": "assets/icons/gearsets/corestrength.png",
+   "mission": "Jefferson Trade Center",
+   "mission_cn": "杰斐逊贸易中心",
+   "faction": "Hyenas",
+   "faction_cn": "鬣狗"
+  },
+  {
+   "loot_en": "Backpack",
+   "loot_cn": "背包",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 12,
+   "last_seen": "2026-12-15",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/backpack.png?v=1791196679",
+   "icon": "assets/icons/gear/backpack.png",
+   "mission": "Federal Emergency Bunker",
+   "mission_cn": "联邦紧急掩体",
+   "faction": "Outcasts",
+   "faction_cn": "流亡者"
+  }
+ ],
+ "caches": [
+  {
+   "loot_en": "Holsters",
+   "loot_cn": "枪套",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 36,
+   "last_seen": "2026-12-15",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/gear/holster.png",
+   "icon": "assets/icons/gear/holster.png",
+   "name": "Prototype Gear Cache",
+   "name_cn": "原型装备缓存"
+  },
+  {
+   "loot_en": "LMGs",
+   "loot_cn": "轻机枪",
+   "category": "slot",
+   "uncertain": false,
+   "appearances": 31,
+   "last_seen": "2026-12-15",
+   "last_seen_en": "1 day ago",
+   "priority": false,
+   "loot_src": "/assets/division2/weapons/lmg.png",
+   "icon": "assets/icons/weapons/lmg.png",
+   "name": "Prototype Weapon Cache",
+   "name_cn": "原型武器缓存"
+  }
+ ],
+ "unknown_names": []
+}
