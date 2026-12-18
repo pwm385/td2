@@ -87,6 +87,10 @@
      "appearances": 42
     },
     {
+     "date": "2026-12-11",
+     "appearances": 45
+    },
+    {
      "date": "2026-12-13",
      "appearances": 45
     },
@@ -611,6 +615,10 @@
      "appearances": 15
     },
     {
+     "date": "2026-12-11",
+     "appearances": 17
+    },
+    {
      "date": "2026-12-13",
      "appearances": 17
     },
@@ -953,6 +961,50 @@
    ]
   },
   {
+   "loot_en": "MMRs",
+   "loot_cn": "精确射手步枪",
+   "category": "slot",
+   "icon": "assets/icons/weapons/mmr.png",
+   "dates": [
+    {
+     "date": "2026-10-03",
+     "appearances": 20
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 21
+    },
+    {
+     "date": "2026-10-24",
+     "appearances": 22
+    },
+    {
+     "date": "2026-11-03",
+     "appearances": 24
+    },
+    {
+     "date": "2026-11-12",
+     "appearances": 25
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 27
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 27
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 29
+    },
+    {
+     "date": "2026-12-11",
+     "appearances": 30
+    }
+   ]
+  },
+  {
    "loot_en": "Ortiz: Reficere",
    "loot_cn": "奥提兹：重塑※",
    "category": "set",
@@ -1037,6 +1089,50 @@
     {
      "date": "2026-12-17",
      "appearances": 34
+    }
+   ]
+  },
+  {
+   "loot_en": "Petrov Defense Group",
+   "loot_cn": "彼得罗夫防御集团",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
+   "dates": [
+    {
+     "date": "2026-10-09",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-10",
+     "appearances": 14
+    },
+    {
+     "date": "2026-10-19",
+     "appearances": 15
+    },
+    {
+     "date": "2026-10-20",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-01",
+     "appearances": 17
+    },
+    {
+     "date": "2026-11-02",
+     "appearances": 18
+    },
+    {
+     "date": "2026-11-28",
+     "appearances": 19
+    },
+    {
+     "date": "2026-12-09",
+     "appearances": 23
+    },
+    {
+     "date": "2026-12-11",
+     "appearances": 25
     }
    ]
   },
@@ -1169,46 +1265,6 @@
    ]
   },
   {
-   "loot_en": "MMRs",
-   "loot_cn": "精确射手步枪",
-   "category": "slot",
-   "icon": "assets/icons/weapons/mmr.png",
-   "dates": [
-    {
-     "date": "2026-10-03",
-     "appearances": 20
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 21
-    },
-    {
-     "date": "2026-10-24",
-     "appearances": 22
-    },
-    {
-     "date": "2026-11-03",
-     "appearances": 24
-    },
-    {
-     "date": "2026-11-12",
-     "appearances": 25
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 27
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 27
-    },
-    {
-     "date": "2026-12-09",
-     "appearances": 29
-    }
-   ]
-  },
-  {
    "loot_en": "Heartbreaker",
    "loot_cn": "碎心者※",
    "category": "set",
@@ -1245,46 +1301,6 @@
     {
      "date": "2026-12-01",
      "appearances": 12
-    }
-   ]
-  },
-  {
-   "loot_en": "Petrov Defense Group",
-   "loot_cn": "彼得罗夫防御集团",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/petrovdefensegroup.png",
-   "dates": [
-    {
-     "date": "2026-10-09",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-10",
-     "appearances": 14
-    },
-    {
-     "date": "2026-10-19",
-     "appearances": 15
-    },
-    {
-     "date": "2026-10-20",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-01",
-     "appearances": 17
-    },
-    {
-     "date": "2026-11-02",
-     "appearances": 18
-    },
-    {
-     "date": "2026-11-28",
-     "appearances": 19
-    },
-    {
-     "date": "2026-12-09",
-     "appearances": 23
     }
    ]
   },
@@ -1753,6 +1769,38 @@
    ]
   },
   {
+   "loot_en": "Urban Lookout",
+   "loot_cn": "城市瞭望※",
+   "category": "set",
+   "icon": "assets/icons/brandsets/urbanlookout.png",
+   "dates": [
+    {
+     "date": "2026-10-03",
+     "appearances": 11
+    },
+    {
+     "date": "2026-11-01",
+     "appearances": 12
+    },
+    {
+     "date": "2026-11-02",
+     "appearances": 13
+    },
+    {
+     "date": "2026-12-02",
+     "appearances": 14
+    },
+    {
+     "date": "2026-12-03",
+     "appearances": 14
+    },
+    {
+     "date": "2026-12-11",
+     "appearances": 15
+    }
+   ]
+  },
+  {
    "loot_en": "Assault Rifle",
    "loot_cn": "突击步枪",
    "category": "slot",
@@ -2133,6 +2181,34 @@
    ]
   },
   {
+   "loot_en": "Hana-U Corporation",
+   "loot_cn": "哈瑙公司",
+   "category": "brand",
+   "icon": "assets/icons/brandsets/hanaucorporation.png",
+   "dates": [
+    {
+     "date": "2026-09-30",
+     "appearances": 13
+    },
+    {
+     "date": "2026-10-09",
+     "appearances": 14
+    },
+    {
+     "date": "2026-11-20",
+     "appearances": 16
+    },
+    {
+     "date": "2026-11-21",
+     "appearances": 16
+    },
+    {
+     "date": "2026-12-11",
+     "appearances": 17
+    }
+   ]
+  },
+  {
    "loot_en": "Legatus S.p.A.",
    "loot_cn": "雷加图斯※",
    "category": "brand",
@@ -2189,30 +2265,30 @@
    ]
   },
   {
-   "loot_en": "Urban Lookout",
-   "loot_cn": "城市瞭望※",
-   "category": "set",
-   "icon": "assets/icons/brandsets/urbanlookout.png",
+   "loot_en": "Mask",
+   "loot_cn": "面具",
+   "category": "slot",
+   "icon": "assets/icons/gear/mask.png",
    "dates": [
     {
-     "date": "2026-10-03",
+     "date": "2026-10-05",
+     "appearances": 10
+    },
+    {
+     "date": "2026-10-18",
      "appearances": 11
     },
     {
-     "date": "2026-11-01",
-     "appearances": 12
-    },
-    {
-     "date": "2026-11-02",
+     "date": "2026-11-18",
      "appearances": 13
     },
     {
-     "date": "2026-12-02",
+     "date": "2026-11-19",
      "appearances": 14
     },
     {
-     "date": "2026-12-03",
-     "appearances": 14
+     "date": "2026-12-11",
+     "appearances": 16
     }
    ]
   },
@@ -2325,30 +2401,6 @@
    ]
   },
   {
-   "loot_en": "Hana-U Corporation",
-   "loot_cn": "哈瑙公司",
-   "category": "brand",
-   "icon": "assets/icons/brandsets/hanaucorporation.png",
-   "dates": [
-    {
-     "date": "2026-09-30",
-     "appearances": 13
-    },
-    {
-     "date": "2026-10-09",
-     "appearances": 14
-    },
-    {
-     "date": "2026-11-20",
-     "appearances": 16
-    },
-    {
-     "date": "2026-11-21",
-     "appearances": 16
-    }
-   ]
-  },
-  {
    "loot_en": "Habsburg Guard",
    "loot_cn": "哈布斯堡禁卫",
    "category": "brand",
@@ -2369,30 +2421,6 @@
     {
      "date": "2026-12-19",
      "appearances": 18
-    }
-   ]
-  },
-  {
-   "loot_en": "Mask",
-   "loot_cn": "面具",
-   "category": "slot",
-   "icon": "assets/icons/gear/mask.png",
-   "dates": [
-    {
-     "date": "2026-10-05",
-     "appearances": 10
-    },
-    {
-     "date": "2026-10-18",
-     "appearances": 11
-    },
-    {
-     "date": "2026-11-18",
-     "appearances": 13
-    },
-    {
-     "date": "2026-11-19",
-     "appearances": 14
     }
    ]
   },
